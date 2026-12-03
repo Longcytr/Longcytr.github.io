@@ -1,0 +1,36 @@
+{
+ "id": "/hi/",
+ "name": "8 अरब में 1",
+ "short_name": "8 अरब में 1",
+ "description": "“8 अरब में 1” (1in8b) की आधिकारिक साइट। मुफ़्त जीवन सिमुलेशन: आज पैदा हो रहे बच्चों में से किसी एक के रूप में संयोग से जन्म लें और 177 देशों और क्षेत्रों के असली आँकड़ों (संयुक्त राष्ट्र, WHO, विश्व बैंक) के आधार पर एक पूरी ज़िंदगी आख़िर तक जिएँ। रजिस्ट्रेशन की ज़रूरत नहीं।",
+ "lang": "hi",
+ "dir": "ltr",
+ "start_url": "/hi/?ref=home",
+ "scope": "/hi/",
+ "display": "standalone",
+ "background_color": "#EBF0ED",
+ "theme_color": "#8C1D3C",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

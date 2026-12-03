@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人生模拟 API · 1in8b Engine (测试版)</title>
+<meta name="description" content="依照真实统计，生成177个国家与地区的人生的人生模拟 API。一个人的一生、依条件的展望、现在活着的人，都能用在 App、研究、教学和企业内容里。有免费方案，不会写程式也能用 AI 做出来。">
+<link rel="canonical" href="https://1in8b.life/zh-hans/api/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#8C1D3C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="80亿分之1">
+<meta property="og:url" content="https://1in8b.life/zh-hans/api/">
+<meta property="og:title" content="人生模拟 API · 1in8b Engine (测试版)">
+<meta property="og:description" content="依照真实统计，生成177个国家与地区的人生的人生模拟 API。一个人的一生、依条件的展望、现在活着的人，都能用在 App、研究、教学和企业内容里。有免费方案，不会写程式也能用 AI 做出来。">
+<meta property="og:image" content="https://1in8b.life/og/api/zh-hans.png?v=e84add9b09">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ko" href="https://1in8b.life/ko/api/">
+<link rel="alternate" hreflang="en" href="https://1in8b.life/en/api/">
+<link rel="alternate" hreflang="ja" href="https://1in8b.life/ja/api/">
+<link rel="alternate" hreflang="zh-Hant" href="https://1in8b.life/zh/api/">
+<link rel="alternate" hreflang="zh-Hans" href="https://1in8b.life/zh-hans/api/">
+<link rel="alternate" hreflang="vi" href="https://1in8b.life/vi/api/">
+<link rel="alternate" hreflang="fr" href="https://1in8b.life/fr/api/">
+<link rel="alternate" hreflang="th" href="https://1in8b.life/th/api/">
+<link rel="alternate" hreflang="es" href="https://1in8b.life/es/api/">
+<link rel="alternate" hreflang="de" href="https://1in8b.life/de/api/">
+<link rel="alternate" hreflang="pt" href="https://1in8b.life/pt/api/">
+<link rel="alternate" hreflang="ru" href="https://1in8b.life/ru/api/">
+<link rel="alternate" hreflang="tr" href="https://1in8b.life/tr/api/">
+<link rel="alternate" hreflang="id" href="https://1in8b.life/id/api/">
+<link rel="alternate" hreflang="it" href="https://1in8b.life/it/api/">
+<link rel="alternate" hreflang="ar" href="https://1in8b.life/ar/api/">
+<link rel="alternate" hreflang="fa" href="https://1in8b.life/fa/api/">
+<link rel="alternate" hreflang="uk" href="https://1in8b.life/uk/api/">
+<link rel="alternate" hreflang="pl" href="https://1in8b.life/pl/api/">
+<link rel="alternate" hreflang="hi" href="https://1in8b.life/hi/api/">
+<link rel="alternate" hreflang="cs" href="https://1in8b.life/cs/api/">
+<link rel="alternate" hreflang="x-default" href="https://1in8b.life/en/api/">
+<style>.t{border-collapse:collapse;width:100%;table-layout:fixed;margin:10px 0 16px;font-size:.92em}.t td:first-child,.t th:first-child{width:38%}.t code{white-space:normal;word-break:break-all}.t td,.t a{white-space:normal;overflow-wrap:anywhere}.t th,.t td{border-bottom:1px solid #0002;padding:6px 8px;text-align:left;vertical-align:top}pre{background:#0000000d;padding:12px;border-radius:8px;overflow-x:auto;font-size:.85em;line-height:1.45}code{font-size:.92em;word-break:break-word}.beta{display:inline-block;font-size:.5em;border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}pre.pr{white-space:pre-wrap;word-break:break-word;font-size:.88em}ol li{margin:6px 0}</style><style>.try-cta{background:#0000000a;border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px}</style><style>.plans[hidden],.pcard[hidden]{display:none!important}.plans{margin:22px 0 8px}.plans h2{margin-bottom:4px}.pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 10px}.pcard{display:flex;flex-direction:column;background:var(--card,#F7FAF8);border:1px solid var(--rule,#C7D2CE);border-radius:10px;padding:16px 16px 14px}.pcard h3{margin:0;font-size:1.05em}.pcard .pfor{margin:0 0 10px;color:var(--ink2,#4A5A61);font-size:.9em}.pcard .pprice{margin:6px 0 4px;font-size:.95em;color:var(--ink2,#4A5A61)}.pcard .pprice b{font-size:1.9em;color:var(--ink,#13212A);letter-spacing:-.01em}.pcard ul{margin:0 0 14px;padding-inline-start:18px;font-size:.9em}.pcard li{margin:3px 0}.pcard .pbtn{margin-top:auto;display:block;text-align:center;background:var(--accent,#8C1D3C);color:var(--accent-ink,#fff);text-decoration:none;font-weight:600;padding:11px 12px;border-radius:8px}.pcard .pbtn:hover{filter:brightness(1.08)}.pcard .pbtn:focus-visible{outline:2px solid var(--accent,#8C1D3C);outline-offset:2px}.pcard .pbtn2{background:transparent;color:var(--accent,#8C1D3C);border:1px solid var(--accent,#8C1D3C)}.pcard .pbtn+.pbtn{margin-top:8px}.pcard p.pyear{margin:0 0 8px;font-size:.88em;color:var(--ink2,#4A5A61)}.pcard p.pyear b{color:var(--ink,#13212A)}.puse{margin:6px 0 10px}.puse h3{margin:14px 0 4px;font-size:1em}.puse .t td:nth-child(2),.puse .t th:nth-child(2){width:24%;text-align:end}.puse .t td:nth-child(3),.puse .t th:nth-child(3){width:22%}.puse .t th{white-space:normal;overflow-wrap:anywhere;vertical-align:bottom}.puse .t td:first-child,.puse .t th:first-child{width:auto}.puse .unote{font-size:.86em;color:var(--ink2,#4A5A61);margin:4px 0 0}.plans .pnote{font-size:.86em;color:var(--ink2,#4A5A61)}pre[dir=ltr],.t code{direction:ltr;unicode-bidi:embed}.mcp{margin:22px 0 10px;padding:18px 18px 12px;border:2px solid var(--stamp,#0F6E68);border-radius:12px;background:var(--card,#F7FAF8)}.mcp h2{margin:0 0 4px}.mcp>p{margin:6px 0}.msteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 12px;padding:0;list-style:none}.mstep{background:var(--paper,#EBF0ED);border:1px solid var(--rule,#C7D2CE);border-radius:10px;padding:14px 14px 12px}.mstep .mn{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--stamp,#0F6E68);color:var(--paper,#fff);font-weight:700;font-size:.9em;margin-inline-end:6px}.mstep b{font-size:1em}.mstep p{margin:8px 0 0;font-size:.9em;color:var(--ink2,#4A5A61)}.maddr{display:block;margin:10px 0 0;padding:10px 12px;border-radius:8px;border:1px dashed var(--stamp,#0F6E68);background:var(--card,#F7FAF8);font:600 .95em/1.3 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink,#13212A);direction:ltr;text-align:left;white-space:nowrap;overflow-x:auto;-webkit-user-select:all;user-select:all}.mcp .mex{font-size:.92em}</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebAPI", "name": "1in8b Engine API", "alternateName": ["人生模拟 API", "1in8b Engine"], "description": "依照真实统计，生成177个国家与地区的人生的人生模拟 API。一个人的一生、依条件的展望、现在活着的人，都能用在 App、研究、教学和企业内容里。有免费方案，不会写程式也能用 AI 做出来。", "url": "https://1in8b.life/zh-hans/api/", "documentation": "https://1in8b.life/en/api/", "termsOfService": "https://1in8b.life/en/api/#terms", "inLanguage": "zh-Hans", "provider": {"@type": "Organization", "name": "1in8b.life", "url": "https://1in8b.life/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free plan", "url": "https://1in8b.life/en/api/#keys"}, "isAccessibleForFree": true}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "url": "https://1in8b.life/zh-hans/api/", "mainEntity": [{"@type": "Question", "name": "1in8b Engine API 是什么？", "acceptedAnswer": {"@type": "Answer", "text": "依照真实统计，生成177个国家与地区的人生的人生模拟 API。一个人的一生、依条件的展望、现在活着的人，都能用在 App、研究、教学和企业内容里。有免费方案，不会写程式也能用 AI 做出来。"}}, {"@type": "Question", "name": "公司或学校也能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。80亿分之1的世界可以透过 1in8b Engine API 借用，在自己的内容和服务里使用，例如教材、报导、活动、展览、故事里的人物、AI App。可以商业使用，只要注明出处；不以营利为目的的研究、教学、非营利和新闻申请就免费。详细内容在API 说明。想在课堂上直接使用这个网站，请看给老师的说明。"}}, {"@type": "Question", "name": "这是真实人物的资料吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。每一段人生都是依照联合国、WHO、世界银行等公开统计模拟出来的，不是真实的人、纪录或预测。使用时请注明是模拟。"}}]}]</script>
+<style>
+:root{--paper:#EBF0ED;--card:#F7FAF8;--ink:#13212A;--ink2:#4A5A61;--ink3:#5F6E72;--rule:#C7D2CE;--accent:#8C1D3C;--accent-ink:#fff;--stamp:#0F6E68}
+@media (prefers-color-scheme:dark){:root{--paper:#0D1316;--card:#141D21;--ink:#E1E9E6;--ink2:#A3B2AF;--ink3:#8A9A96;--rule:#2A383D;--accent:#E2678A;--accent-ink:#1B0910;--stamp:#4CC0AF;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:18px 16px}
+.brand{font:700 22px/1 Hahmlet,serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.brand em{font-style:normal;color:var(--accent)}
+.act{display:flex;align-items:center;gap:12px;flex:1;min-width:0;justify-content:flex-end}.langs{position:relative}.langs summary{list-style:none;cursor:pointer;color:var(--ink2);font-size:14px;font-weight:500;line-height:1;border:1px solid var(--rule);border-radius:999px;padding:9px 12px;white-space:nowrap;display:flex;gap:6px;align-items:center}.langs summary::-webkit-details-marker{display:none}.langs summary:hover{color:var(--ink)}.langs summary i{font-style:normal;font-size:11px}.langs[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}.langs .ll{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:5;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px;display:grid;grid-template-columns:repeat(2,max-content);gap:2px;box-shadow:0 8px 24px rgba(0,0,0,.14)}.langs .ll a{color:var(--ink2);font-size:14px;font-weight:500;line-height:1;text-decoration:none;border-radius:999px;padding:9px 12px;white-space:nowrap}.langs .ll a:hover{color:var(--ink)}.langs .ll a[aria-current=page]{background:var(--ink);color:var(--paper);font-weight:600}
+@media (max-width:560px){.top{padding:14px 16px}.langs summary{font-size:13.5px;padding:8px 10px}.brand{font-size:20px}}
+.go{background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:9px 16px;border-radius:4px;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
+h1{font:700 clamp(30px,7vw,44px)/1.2 Hahmlet,serif;letter-spacing:-.025em;margin:14px 0 10px}
+h2{font:700 21px/1.35 Hahmlet,serif;margin:34px 0 12px}
+.kicker{font-size:13px;color:var(--stamp);font-weight:600;letter-spacing:.02em}
+.lead{font-size:17px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.st{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.st b{display:block;font:700 22px/1.3 Hahmlet,serif}.st span{display:block;font-size:13px;color:var(--ink2)}.st small{display:block;font-size:12px;color:var(--ink3);margin-top:4px}
+.cta{display:block;margin:30px 0 6px;padding:18px 20px;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:4px}
+.cta p{margin:0 0 12px}.cta a.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:4px}
+ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.tags li{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:14px}
+.jump{display:flex;flex-wrap:wrap;gap:4px 16px;margin:4px 0 0;font-size:14.5px}.jump a{color:var(--ink2);white-space:nowrap}.jump a:hover{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:12px;color:var(--ink2);font-weight:600}
+.tw{overflow:visible}th{position:sticky;top:0;z-index:1;background:var(--paper);box-shadow:inset 0 -1px 0 var(--rule)}
+@media (max-width:860px){.tw{overflow:auto;max-height:78vh;-webkit-overflow-scrolling:touch}}
+footer{max-width:860px;margin:0 auto;padding:20px 16px 48px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
+html[lang=zh-Hant] body{font-family:'PingFang SC','Noto Sans SC','Noto Sans CJK SC','Microsoft YaHei',system-ui,sans-serif;word-break:normal;line-break:strict}html[lang=zh-Hant] h1,html[lang=zh-Hant] h2,html[lang=zh-Hant] .brand{font-family:'Noto Serif SC','Noto Serif CJK SC','Songti SC','SimSun',serif}</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/zh-hans/">80亿分之<em>1</em></a><span class="act"><details class="langs"><summary lang="zh-Hans">简体中文<i aria-hidden="true">▾</i></summary><span class="ll"><a href="/en/api/" hreflang="en" lang="en">English</a><a href="/ko/api/" hreflang="ko" lang="ko">한국어</a><a href="/ja/api/" hreflang="ja" lang="ja">日本語</a><a href="/zh/api/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/zh-hans/api/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="/vi/api/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/fr/api/" hreflang="fr" lang="fr">Français</a><a href="/th/api/" hreflang="th" lang="th">ไทย</a><a href="/es/api/" hreflang="es" lang="es">Español</a><a href="/de/api/" hreflang="de" lang="de">Deutsch</a><a href="/pt/api/" hreflang="pt" lang="pt">Português</a><a href="/ru/api/" hreflang="ru" lang="ru">Русский</a><a href="/tr/api/" hreflang="tr" lang="tr">Türkçe</a><a href="/id/api/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/it/api/" hreflang="it" lang="it">Italiano</a><a href="/ar/api/" hreflang="ar" lang="ar">العربية</a><a href="/fa/api/" hreflang="fa" lang="fa">فارسی</a><a href="/uk/api/" hreflang="uk" lang="uk">Українська</a><a href="/pl/api/" hreflang="pl" lang="pl">Polski</a><a href="/hi/api/" hreflang="hi" lang="hi">हिन्दी</a><a href="/cs/api/" hreflang="cs" lang="cs">Čeština</a></span></details><a class="go" href="/zh-hans/">出生</a></span></header>
+<main>
+
+<p class="kicker">1in8b Engine · 推动80亿分之1的人生模拟</p>
+<h1>1in8b Engine API <span class="beta">测试版</span></h1>
+<p class="lead">在<a href="/zh-hans/">80亿分之1</a>，你会成为此刻诞生的婴儿之一，走完仅此一次的人生。出生的地方无法选择。1in8b Engine API 把背后的引擎借给你：设定国家、出生年份等条件，一次跑很多段人生，用统计比较人生会有什么不同。不会写程式也没关系，请AI帮忙，就能做出属于自己的实验页面。</p>
+<p class="try-cta"><b>拿到金钥了吗？马上试试看。</b><a href="/zh-hans/api/try/">试用 1in8b Engine</a> 页面只要按按钮就能呼叫引擎，不必写程式。按下金钥邮件里的连结，打开时金钥已经填好。</p>
+<h2 id="org">企业与机构使用</h2>
+<p>公司、学校、媒体、团体也能在自己的内容和服务里使用 1in8b Engine。可以商业使用，只要注明出处「1in8b Engine (1in8b.life)」。</p>
+<ul><li><b>教育内容</b>：在教材和学习 App 里亲自活一次「如果生在别的国家」</li><li><b>报导与报告</b>：读者亲自出生一次的互动报导，把国家和年代并排的图表</li><li><b>活动与展览</b>：公司或团体的活动页面，博物馆和展场的互动机台</li><li><b>故事里的人物</b>：小说、影片、虚拟世界里人物的背景</li><li><b>多元教育</b>：在员工训练里，一年一年边选边活过另一个国家的人生</li><li><b>AI App</b>：用 MCP 连上 AI App，在对话中叫出人生</li></ul>
+<p><b>可以长久使用</b>：v1 的网址和栏位不会拿掉。每半年会冻结一个研究版引擎，可以再跑出同样的结果。回答里没有真实的人，呼叫时只需要金钥。</p>
+<p><b>不可以做的事</b>：用在对真实的人的决定（招募、保险、贷款等），把模拟当成预测、官方统计或市场资料，用回答训练 AI 模型，转售 API 或共用金钥。详细内容在<a href="/en/api/#terms">条款</a>。</p>
+<p><b>用量与价格</b>：先用免费金钥试试，用量变大再换到<a href="#plans">付费方案</a>。不以营利为目的的研究、教学、非营利和新闻<a href="/en/api/#public">申请就免费</a>。用量超过最大的方案，或在特定期间大量使用时，请写信到 <a href="mailto:contact@1in8b.life">contact@1in8b.life</a>。</p>
+
+<section class="plans" id="plans">
+<h2>方案</h2>
+<p>先用免费金钥开始，需要更多时再选择方案。</p>
+<div class="pcards"><div class="pcard"><h3>免费</h3><p class="pprice"><b>US$0</b></p><p class="pfor">试试引擎，做一点小实验</p><ul><li>每月2,000个人生单位</li><li>每次呼叫 life 最多5人，simulate 最多60单位</li><li>每分钟可呼叫30次</li></ul><a class="pbtn pbtn2" href="mailto:api@1in8b.life">取得免费金钥</a></div><div class="pcard" data-plan="builder"><h3>Builder</h3><p class="pprice"><b>US$9</b> / 月</p><p class="pyear" data-plan="builder">或 <b>US$90</b> / 年<span class="psave" data-plan="builder"> · 12 个月只要 10 个月的价格</span></p><p class="pfor">一个人做的应用程式或小专案</p><ul><li>每月200,000个人生单位</li><li>每次呼叫 life 最多50人，simulate 最多400单位</li><li>每分钟可呼叫300次</li></ul><a class="pbtn" href="https://buy.stripe.com/bJecN6ck5cLfd0z7dz4ow1w" rel="nofollow">按月订阅</a><a class="pbtn pbtn2 pyear" data-plan="builder" href="https://buy.stripe.com/8x2fZi5VHeTn9On55r4ow1J" rel="nofollow">订阅一年</a></div><div class="pcard" data-plan="studio"><h3>Studio</h3><p class="pprice"><b>US$69</b> / 月</p><p class="pyear" data-plan="studio">或 <b>US$690</b> / 年<span class="psave" data-plan="studio"> · 12 个月只要 10 个月的价格</span></p><p class="pfor">大型专案、有很多人生活的世界</p><ul><li>每月5,000,000个人生单位</li><li>每次呼叫 life 最多100人，simulate 最多400单位</li><li>每分钟可呼叫1,500次</li></ul><a class="pbtn" href="https://buy.stripe.com/14AfZi97T8uZ2lV9lH4ow1x" rel="nofollow">按月订阅</a><a class="pbtn pbtn2 pyear" data-plan="studio" href="https://buy.stripe.com/9B6bJ2gAl26B5y71Tf4ow1K" rel="nofollow">订阅一年</a></div></div>
+<div class="puse"><h3>依用途看方案</h3><table class="t"><tr><th>用途</th><th>每月人生单位</th><th>适合的方案</th></tr><tr><td><b>小说或漫画的角色</b>：为 50 个角色各抽出四种人生，再从中挑选</td><td>200</td><td>免费</td></tr><tr><td><b>课堂</b>：30 位学生，四堂课中每人五个人生</td><td>600</td><td>免费</td></tr><tr><td><b>有 1 万名使用者的应用程式</b>：每位使用者每月三个人生</td><td>30,000</td><td>Builder</td></tr><tr><td><b>涵盖每个国家的研究</b>：177 个国家和地区，每处男女各 300 个人生</td><td>106,200</td><td>Builder</td></tr><tr><td><b>有 20 万名使用者的应用程式</b>：每位使用者每月三个人生</td><td>600,000</td><td>Studio</td></tr><tr><td><b>横跨出生年份的研究</b>：10 个国家、1950–2025 年共 76 个年份，每年 600 个人生（过去的年份算 2 单位）</td><td>912,000</td><td>Studio</td></tr></table><p class="unote">一个人生算 1 单位（出生在过去的年份或未来世界的人生算 2 单位）。研究、教学、非营利组织、新闻这类不以赚钱为目的的公共用途，可以申请免费使用一年 Builder 规模（<a href="/en/api/#public" hreflang="en">方法</a>）。</p></div>
+<p class="pnote">方案是订阅制。Stripe 的 Link 是销售方，负责税务、收据与取消。付款后会回到只显示一次金钥的页面，先前寄到该信箱的金钥会停止使用（本月已用的量会延续）。随时可以取消，已付费的期间结束前仍可使用。<span class="pyear-note"> 年方案的人生单位也是每个月重新补上，数量和月方案一样。</span>付款后30天内，写信到<a href="mailto:contact@1in8b.life">contact@1in8b.life</a>就能申请退款。付款资料只留在 Stripe，使用条款在<a href="/en/api/#terms" hreflang="en">英文页面</a>。</p>
+<p class="pnote-cn" hidden>在中国大陆，方案以支付宝一次性购买，有30天和一年两种，不会自动续订。这类销售由营运者担任卖方，负责税务、收据与退款。付款后会回到只显示一次金钥的页面，先前寄到该信箱的金钥会停止使用（本月已用的量会延续）。再次购买同一方案，时间会接在剩余期间之后；期间结束后，金钥会回到免费方案。弄丢金钥时，请用付款时的信箱写信到<a href="mailto:api@1in8b.life">api@1in8b.life</a>。付款后30天内，写信到<a href="mailto:contact@1in8b.life">contact@1in8b.life</a>就能申请退款。付款资料只留在 Stripe，<a href="/en/api/#terms" hreflang="en">使用条款</a>在英文页面。</p>
+</section>
+<section class="mcp" id="mcp">
+<h2>直接连接AI应用程式（MCP）</h2>
+<p>在 Claude 这类AI应用程式中把引擎加为连接器，不用写程式、不用档案，用对话就能使用。只要三个步骤。</p>
+<ol class="msteps"><li class="mstep"><span class="mn">1</span><b>取得免费金钥</b><p>寄任何一封信到 <a href="mailto:api@1in8b.life">api@1in8b.life</a>，金钥会马上回信寄给你。</p></li><li class="mstep"><span class="mn">2</span><b>新增自订连接器</b><p>在 Claude（网页版、桌面版）的设定 → 连接器中按「新增自订连接器」，填入下方网址。其他AI应用程式也一样，在 MCP 连接器的选单填入同一个网址即可。</p><code class="maddr" dir="ltr" tabindex="0">https://1in8b.life/mcp</code></li><li class="mstep"><span class="mn">3</span><b>贴上一次金钥</b><p>按下「连接」后会开启 1in8b.life 的页面，在那里贴上一次金钥就完成了。金钥不会交给AI应用程式。</p></li></ol>
+<p class="mex">接着只要这样说就行：「请从1950年出生在韩国的奶奶开始，过三代人生」、「请比较1960年和今天的印度孩子」。每次呼叫都会使用金钥的单位。</p>
+</section>
+<h2 id="build">用在专案里</h2>
+<ul><li><b>NPC 与虚拟世界：</b>把现在活着的人（<code>/person</code>）变成城镇居民，工作、家庭和经历过的历史都会一起带来；呼叫一次 <code>/live</code>，就有 10 个人度过一年。</li><li><b>App 与互动故事：</b><code>/live</code> 会把每个决定连同世界给的机率一起送来。画面由你来画，选择由那个人来做。</li><li><b>AI 评测与研究：</b>用依居住地比例抽出的人来测试 AI，或依条件分组比较人生。请务必注明结果来自模拟。</li><li><b>课堂与历史：</b>可以出生在 1950 年以后的任何一年，每一年都带着当时的国家，以及触及人们的历史。</li><li>所有呼叫与条件都在<a href="/en/api/">英文说明</a>里，给 AI 工具的规格在 <code>/api/v1/openapi.json</code>。</li></ul>
+<h2 id="ai">不写程式，用AI试试看</h2>
+<ol><li><b>取得金钥：</b>寄一封任何内容的信到 <a href="mailto:api@1in8b.life">api@1in8b.life</a>，免费金钥会立刻回信寄到。金钥以 <code>k8b_</code> 开头。</li><li><b>请AI帮忙：</b>把下面的文字整段复制，贴到你使用的AI聊天里。不要把金钥告诉AI。</li><li><b>打开档案：</b>下载AI做好的HTML档，用浏览器打开。聊天里的预览画面可能会挡住连线而无法运作。</li><li><b>开始实验：</b>在页面最上方的栏位贴上金钥，选两个国家比较看看。出现错误时，把画面上的讯息原封不动贴给AI，它就会帮你修好。</li></ol>
+<h3>复制后贴上的文字</h3>
+<pre class="pr" dir="auto" tabindex="0">请帮我做一个可以直接用网页浏览器打开的HTML档。HTML、CSS、JavaScript全部放在这一个档案里，不需要安装任何东西。
+这个页面用 1in8b Engine API（说明：https://1in8b.life/en/api/）比较两个国家模拟出来的人生。
+
+1. 最上方放一个贴上API金钥的栏位。金钥以 k8b_ 开头。只在页面开着的时候使用，不要写进档案里。
+2. 两个选国家的选单。清单从 https://1in8b.life/api/v1/countries 取得（不需要金钥）。使用每一项的 iso3，名称显示 name.zh。再放一个出生年份的栏位（1950〜2025，空白代表今天的世界）。
+3. 按下「比较」按钮时，每个国家呼叫这个网址：
+   https://1in8b.life/api/v1/simulate?country=ISO3&amp;n=15
+   有填出生年份就加上 &amp;year=年份，标头是 Authorization: Bearer &lt;金钥&gt;
+4. 回传的答案里有 female 和 male，各自有 age_at_death.mean（平均寿命）、survival[&quot;65&quot;]（活到65岁的比例）、children_by_46（46岁前孩子数的平均）、at_40.working（40岁时在工作的比例）、at_40.education（40岁时各学历的比例）。比例是0到1之间的数字。请把两个国家并排，用简单的句子和长条图，用中文呈现。
+5. 在结果下方写上：「这些是 1in8b Engine（1in8b.life）模拟的人生，不是真实的人。每种性别15人，数字只是大概。」
+6. 呼叫失败时，在画面上显示答案里的 error 文字。
+免费金钥每次最多60、每月最多2000个人生单位。这个比较每个国家用30单位（填了出生年份是60），所以 n 请维持15。</pre>
+<h2 id="more">再试试看</h2>
+<ul><li>请AI改成「比较同一个国家1960年出生和今天出生的人生」。</li><li>想把一个人的一生当成故事来看，就请它改用 <code>/api/v1/life?record=1</code>。纪录是英文，可以一起请它翻译。</li><li>像「也显示人生是怎么结束的（名称从 /api/v1/causes 取得）」「把图表做得更清楚」这样一次改一件事，很快就会熟悉和AI一起做东西的方法。</li></ul>
+<h2 id="free">免费试用</h2>
+<ul><li>每把金钥每月2000个人生单位。今天的世界里一段人生是1单位，过去的年份或未来的世界是2单位。</li><li>每次呼叫：逐一查看（life）最多5人，比较（simulate）最多60单位。每分钟最多30次。</li><li>上面的比较每月大约可以做33次（填了出生年份大约16次）。如果需要用更多，请写信到 <a href="mailto:contact@1in8b.life">contact@1in8b.life</a>。</li><li>如果是研究（大学、研究机构）、教学、非营利组织与公家机关、新闻报导等不赚钱的公共目的，可以免费使用一年 builder 方案的大小。请用收（或将收）金钥的地址写信到 <a href="mailto:contact@1in8b.life">contact@1in8b.life</a>，说明你是谁、要做什么。</li></ul>
+<h2 id="tech">给开发者的摘要</h2>
+<p>只整理了用程式直接呼叫时需要知道的事。所有参数、栏位与范例都在<a href="/en/api/#engine" hreflang="en">英文说明书</a>里。</p>
+<table class="t"><tr><td><code>GET /api/v1/life</code></td><td>一个人的人生，从出生到结束（或到你想停下的年龄）：学校、工作、家庭、搬家、如何结束，需要的话还有每一年的数字与纪录。</td></tr><tr><td><code>GET /api/v1/simulate</code></td><td>依你选的条件一次跑很多段人生的展望：寿命、存活、死因、40岁时的学历、工作与收入、家庭、搬家。</td></tr><tr><td><code>GET /api/v1/person</code></td><td>现在活着的人：任何年龄，或你要找的人（韩国的护理师、秘鲁的奶奶）。还能拿到一个权杖，从那里继续过下去。</td></tr><tr><td><code>GET /api/v1/lineage</code></td><td>同一个家族一代接一代的人生：一个人的人生，接着是在这段人生中长大的最年长孩子，在父母当时所在的年份、国家与家境中出生，带着这段人生给的家人（名字、兄弟姊妹、父母与祖父母离世的年份）生活，共2至5代。</td></tr><tr><td><code>POST /api/v1/live</code></td><td>从外部一步一步过的人生：每个决定由你自己下，人生的状态以封存的权杖往返。</td></tr><tr><td><code>GET /api/v1/countries, causes, jobs, groups</code></td><td>不需要金钥：答案中出现的国家、死因、职业、群体的代码与名称。给AI工具用的规格在 <code>/api/v1/openapi.json</code>。</td></tr></table>
+<pre dir="ltr">curl -H 'Authorization: Bearer k8b_…' 'https://1in8b.life/api/v1/simulate?country=KOR&amp;n=30'</pre>
+<ul><li>金钥要放在 <code>Authorization: Bearer k8b_…</code> 标头中送出。请把金钥放在伺服器上。放进网页或让人下载的应用程式里，任何人都读得到。</li><li>常用参数：<code>country</code>（ISO三个字母的代码，省略的话依出生比例抽选）、<code>sex</code>、<code>year</code>（1950–2025，过去的世界）或 <code>future=1</code>（未来的世界）、<code>n</code>（人数）、<code>seed</code>（相同的 seed 与相同的引擎版本会得到相同的人生）、<code>record=1</code>（逐年纪录，英文）。</li><li>加上 <code>lang=ko</code> 这样的参数，纪录与选择的文字就会以20种语言中的那一种送来。<code>/simulate</code> 一次最多可以并排比较4个国家（<code>country=KOR,NGA</code>）和6个出生年份（<code>years=1960,today,future</code>）。每段人生经历过的事（<code>met</code>：战争、灾害、停电、家里第一次有电和电视等）会连同年龄与年份一起送来。</li><li>以人生单位计算。今天的世界里一段人生是1单位，过去的年份或未来的世界是2单位。每个答案的 <code>usage</code> 会显示本月的使用量。</li><li>错误也是 JSON：<code>error</code>（发生了什么）、<code>code</code>（给程式用）、<code>status</code>。400 是引擎无法接受的参数，或世界里没有的条件；401 是没有金钥或不认得的金钥；429 是呼叫太多（<code>rate</code>）或本月的单位用完了（<code>month</code>，<code>more</code> 说明哪里可以取得更多，<code>resets</code> 是下个月重新开始的日期）。</li><li>v1 的路径与栏位不会被移除或改名。<code>meta.engine</code> 改变时，同一个 seed 可能得到不同的人生。想重现结果，请保留引擎版本与日期。</li></ul>
+<h2 id="know">请先知道</h2>
+<ul><li>API的人生是依照真实统计模拟出来的，不是真实的世界，也不是真实的人。最沉重的内容（自杀等几项）只有在你要求时才会出现。</li><li>我们会留意每把金钥的使用方式，违反使用条款的金钥可能会被停用。</li><li>展示结果时，请注明出处「1in8b Engine (1in8b.life)」。</li><li>金钥只能自己用。不要给别人，也不要放在公开的地方。弄丢了，从同一个信箱再寄一次信，就会收到新的金钥。</li><li>不要用来做关于真实人物的决定（健康、保险、贷款、工作等）。</li><li>技术说明和完整的使用条款在<a href="/en/api/" hreflang="en">英文页面</a>，适用那里的条款。</li></ul>
+<p class="methods">用于研究或教学：<a href="/en/methods/" hreflang="en">方法与验证</a>（来源、如何对齐资料、与实际的差距、限制、引用方式），以及一年内保持不变的研究用固定版本（<code>engine</code>），以英文说明。</p>
+<p class="methods">不写程式、直接用在课堂上：<a href="/zh-hans/edu/">给老师的教学版指引</a>（教学版画面、40分钟的课程流程、班级代码）。</p>
+
+</main>
+<footer><p><a href="/zh-hans/">80亿分之1</a> · <a href="/zh-hans/about/">关于本站</a> · <a href="/zh-hans/c/">177个国家与地区的统计</a> · <a href="/en/api/" hreflang="en" lang="en">English</a> · <a href="/ko/api/" hreflang="ko" lang="ko">한국어</a> · <a href="/ja/api/" hreflang="ja" lang="ja">日本語</a> · <a href="/vi/api/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/fr/api/" hreflang="fr" lang="fr">Français</a> · <a href="/th/api/" hreflang="th" lang="th">ไทย</a> · <a href="/es/api/" hreflang="es" lang="es">Español</a> · <a href="/de/api/" hreflang="de" lang="de">Deutsch</a> · <a href="/pt/api/" hreflang="pt" lang="pt">Português</a> · <a href="/ru/api/" hreflang="ru" lang="ru">Русский</a> · <a href="/tr/api/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/id/api/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/it/api/" hreflang="it" lang="it">Italiano</a> · <a href="/ar/api/" hreflang="ar" lang="ar">العربية</a> · <a href="/fa/api/" hreflang="fa" lang="fa">فارسی</a> · <a href="/uk/api/" hreflang="uk" lang="uk">Українська</a> · <a href="/pl/api/" hreflang="pl" lang="pl">Polski</a> · <a href="/hi/api/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/cs/api/" hreflang="cs" lang="cs">Čeština</a> · <a href="/zh-hans/privacy/">隐私权政策</a></p></footer>
+</body>
+</html>

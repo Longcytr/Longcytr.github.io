@@ -1,0 +1,36 @@
+{
+ "id": "/cs/",
+ "name": "1 z 8 miliard",
+ "short_name": "1 z 8 miliard",
+ "description": "Oficiální stránka „1 z 8 miliard“ (1in8b). Bezplatný simulátor života: naroď se náhodně jako jedno z dnešních dětí a prožij celý život až do konce podle skutečných dat o 177 zemích a územích (OSN, WHO, Světová banka). Bez registrace.",
+ "lang": "cs",
+ "dir": "ltr",
+ "start_url": "/cs/?ref=home",
+ "scope": "/cs/",
+ "display": "standalone",
+ "background_color": "#EBF0ED",
+ "theme_color": "#8C1D3C",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

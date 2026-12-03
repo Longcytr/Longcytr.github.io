@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ko" dir="ltr" data-lang="ko" data-page="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>80억 분의 10 · 같은 순간에 태어난 열 명의 일생</title>
+<meta name="description" content="같은 날 세상에 온 아기 열 명이 각자의 삶을 끝까지 사는 모습을 다 함께 지켜봐요. 실제 사람이 아닌, 실제 통계로 살린 인생 시뮬레이션이에요.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://1in8b.life/ko/show/">
+<link rel="alternate" hreflang="en" href="https://1in8b.life/en/show/"><link rel="alternate" hreflang="ko" href="https://1in8b.life/ko/show/"><link rel="alternate" hreflang="ja" href="https://1in8b.life/ja/show/"><link rel="alternate" hreflang="zh-Hant" href="https://1in8b.life/zh/show/"><link rel="alternate" hreflang="vi" href="https://1in8b.life/vi/show/"><link rel="alternate" hreflang="fr" href="https://1in8b.life/fr/show/"><link rel="alternate" hreflang="th" href="https://1in8b.life/th/show/"><link rel="alternate" hreflang="es" href="https://1in8b.life/es/show/"><link rel="alternate" hreflang="de" href="https://1in8b.life/de/show/"><link rel="alternate" hreflang="pt" href="https://1in8b.life/pt/show/"><link rel="alternate" hreflang="ru" href="https://1in8b.life/ru/show/"><link rel="alternate" hreflang="tr" href="https://1in8b.life/tr/show/"><link rel="alternate" hreflang="id" href="https://1in8b.life/id/show/"><link rel="alternate" hreflang="it" href="https://1in8b.life/it/show/"><link rel="alternate" hreflang="ar" href="https://1in8b.life/ar/show/"><link rel="alternate" hreflang="fa" href="https://1in8b.life/fa/show/"><link rel="alternate" hreflang="uk" href="https://1in8b.life/uk/show/"><link rel="alternate" hreflang="pl" href="https://1in8b.life/pl/show/"><link rel="alternate" hreflang="hi" href="https://1in8b.life/hi/show/"><link rel="alternate" hreflang="cs" href="https://1in8b.life/cs/show/">
+<meta property="og:type" content="website"><meta property="og:title" content="80억 분의 10 · 같은 순간에 태어난 열 명의 일생"><meta property="og:description" content="같은 날 세상에 온 아기 열 명이 각자의 삶을 끝까지 사는 모습을 다 함께 지켜봐요. 실제 사람이 아닌, 실제 통계로 살린 인생 시뮬레이션이에요.">
+<meta property="og:url" content="https://1in8b.life/ko/show/"><meta property="og:image" content="https://1in8b.life/show/og-ko-s2.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C1215">
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>/* 같은 날 태어난 열 명 (show_pages.py, show.js). A control room: the camera on air as one big monitor with its bug, lower third
+   and subtitles; ten live cameras as a wall; the crawl at the foot. One dark look on purpose (monitors in a dim room), in
+   1in8b.life's dark tokens: teal-black room, burgundy-pink on air, teal for a choice made, gold for the life one cheers for. */
+:root {
+  color-scheme: dark;
+  --room: #0C1215; --panel: #141D21; --panel2: #1A2428; --ink: #E6EDEA; --ink2: #A9B7B4; --ink3: #8A9A97; --rule: #2A383D;
+  --onair: #E2678A; --onair-ink: #1B0910; --stamp: #4CC0AF; --stamp-ink: #06201D; --gold: #D9AF59; --loss: #C9CDD8;
+  --sub-bg: rgba(5, 9, 11, .7); --line: #3987e5; --line-fill: rgba(57,135,229,.16); --gain: #3987e5; --drop: #e66767;
+  --f-display: 'Hahmlet', 'Noto Serif KR', 'Apple SD Gothic Neo', serif;
+  --f-body: 'IBM Plex Sans KR', 'IBM Plex Sans Arabic', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'IBM Plex Sans KR', ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html { background: var(--room); }
+body { margin: 0; background: var(--room); color: var(--ink); font-family: var(--f-body); font-size: 14px; line-height: 1.55; -webkit-font-smoothing: antialiased; padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px)); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+[hidden] { display: none !important; }
+a { color: var(--stamp); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--stamp); outline-offset: 2px; }
+body:not([data-state="on"]) main, body:not([data-state="on"]) .ticker, body:not([data-state="on"]) .bar .ctl, body:not([data-state="on"]) .scrub { display: none; }
+body[data-state="on"] .soon { display: none; }
+.soon { padding-block: 48px 24px; display: grid; gap: 10px; }
+.soon h2 { font-family: var(--f-display); font-size: 26px; margin: 0; }
+.soon p { margin: 0; color: var(--ink2); max-width: 60ch; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; background: var(--panel); border-bottom: 1px solid var(--rule); }
+.bar .wrap { padding-block: 8px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; flex-wrap: wrap; }
+.live { font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .08em; background: var(--onair); color: var(--onair-ink); padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 5px; }
+.live i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; display: inline-block; animation: blink 1.4s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+/* after a season has aired (body.done): the badges say it is a rewatch, never ON AIR; 처음부터 shows beside the controls */
+.rr-tag { display: none; font-size: 11px; font-weight: 600; background: var(--panel2); color: var(--ink2); border: 1px solid var(--rule); padding: 1px 7px; border-radius: 4px; line-height: 1.4; }
+.done .live { display: none; }
+.done .rr-tag { display: inline-flex; align-items: center; }
+#from0 { display: none; }
+.done #from0 { display: inline-block; }
+.brand h1 { font-family: var(--f-display); font-size: 19px; margin: 0; line-height: 1.2; }
+.brand small { color: var(--ink3); font-size: 12px; }
+.home { font-size: 12.5px; line-height: 1.3; color: var(--ink2); text-decoration: none; border: 1px solid var(--rule); border-radius: 7px; padding: 4px 9px; white-space: nowrap; }
+.home:hover, .home:focus-visible { color: var(--ink); border-color: var(--ink3); }
+.ctl { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.clock { font-family: var(--f-mono); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; margin-inline-end: 4px; }
+.btn { border: 1px solid var(--rule); background: var(--panel2); border-radius: 7px; padding: 5px 11px; font-size: 12.5px; line-height: 1.3; text-decoration: none; color: var(--ink); display: inline-block; }
+.btn.on { background: var(--ink); color: var(--room); border-color: var(--ink); }
+.btn.play { background: var(--onair); color: var(--onair-ink); border-color: var(--onair); font-weight: 700; min-width: 56px; }
+#liveBtn { border-color: var(--onair); color: var(--onair); }
+.speeds { display: none; border: 1px solid var(--rule); border-radius: 7px; overflow: hidden; }
+.behind .speeds { display: inline-flex; }
+.speeds button { border: 0; background: var(--panel2); padding: 5px 8px; font-size: 11.5px; }
+.speeds button + button { border-inline-start: 1px solid var(--rule); }
+.speeds button.on { background: var(--ink); color: var(--room); }
+.scrub { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; }
+.scrub input { width: 100%; accent-color: var(--onair); }
+.scrub small { font-size: 11.5px; color: var(--ink3); font-family: var(--f-mono); }
+
+.stage { padding-block: 16px 10px; display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 14px; align-items: start; }
+.mon { position: relative; border-radius: 10px; overflow: hidden; background: #000; aspect-ratio: 16 / 9; max-width: 100%; box-shadow: 0 0 0 1px var(--rule), 0 18px 50px -20px rgba(0,0,0,.8); }
+.mon canvas, .cam canvas, .sh-mon canvas, .cmpl .th canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+.scan::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 2px, rgba(0,0,0,.09) 2px 3px), radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,0,0,.38) 100%); }
+.bug { position: absolute; top: 10px; inset-inline-start: 12px; display: flex; gap: 6px; align-items: center; font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .06em; z-index: 2; }
+.bug .cn { background: var(--sub-bg); color: var(--ink); padding: 2px 7px; border-radius: 4px; }
+.tc { position: absolute; top: 10px; inset-inline-end: 12px; font-family: var(--f-mono); font-size: 11.5px; background: var(--sub-bg); padding: 2px 7px; border-radius: 4px; z-index: 2; font-variant-numeric: tabular-nums; }
+.lower { position: absolute; inset-inline-start: 12px; bottom: 14px; z-index: 2; display: grid; max-width: 62%; }
+.lower .n { background: var(--ink); color: var(--room); font-weight: 700; padding: 3px 10px; font-size: clamp(13px, 1.8vw, 17px); border-radius: 4px 4px 0 0; justify-self: start; overflow-wrap: anywhere; }
+.lower .w { background: var(--onair); color: var(--onair-ink); font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 0 4px 4px 4px; justify-self: start; }
+.sub { position: absolute; left: 50%; transform: translateX(-50%); bottom: 64px; width: min(86%, 760px); text-align: center; z-index: 2; display: grid; gap: 6px; justify-items: center; }
+.sub .s1 { background: var(--sub-bg); padding: 6px 12px; border-radius: 6px; font-weight: 700; font-size: clamp(15px, 2.4vw, 24px); line-height: 1.35; text-wrap: balance; }
+.sub .s2 { background: var(--sub-bg); padding: 3px 10px; border-radius: 6px; font-size: clamp(12px, 1.5vw, 14px); color: var(--ink2); }
+.sub .s2.voice { color: var(--ink); font-style: italic; }
+.sub .s2.think::after { content: "…"; display: inline-block; width: 1em; overflow: hidden; vertical-align: bottom; animation: dots 1.2s steps(3, end) infinite; }
+@keyframes dots { 0% { width: 0; } 100% { width: 1em; } }
+.picks { position: absolute; inset-inline-end: 12px; bottom: 14px; z-index: 2; display: grid; gap: 5px; justify-items: end; max-width: 46%; }
+.picks span { background: var(--sub-bg); border: 1px solid rgba(255,255,255,.18); padding: 3px 9px; border-radius: 999px; font-size: 12px; line-height: 1.35; text-align: end; transition: opacity .4s, background .4s; }
+.picks.done span { opacity: .35; }
+.picks.done span.pk { opacity: 1; background: var(--stamp); color: var(--stamp-ink); border-color: var(--stamp); font-weight: 700; }
+.timer { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255,255,255,.08); z-index: 2; }
+.timer i { display: block; height: 100%; background: var(--onair); width: 0; }
+.flash { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.12) 0 1px, rgba(0,0,0,.25) 1px 2px), repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 2px, rgba(0,0,0,0) 2px 5px); }
+.flash.go { animation: flash .22s ease-out; }
+@keyframes flash { 0% { opacity: .9; } 100% { opacity: 0; } }
+.mon.mourn canvas { filter: saturate(.55); }
+
+.side { display: grid; gap: 10px; align-content: start; }
+.card { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; }
+.card h2 { font-size: 12px; font-family: var(--f-mono); color: var(--ink3); font-weight: 500; letter-spacing: .06em; margin: 0; }
+.big { font-family: var(--f-mono); font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.card p { margin: 0; color: var(--ink2); font-size: 13px; }
+.cheers { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 2px 9px; font-size: 12px; background: transparent; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.wallh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; padding-block: 6px 8px; }
+.wallh h2 { font-family: var(--f-display); font-size: 18px; margin: 0; }
+.wallh p { margin: 0; color: var(--ink3); font-size: 12.5px; }
+.wall { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 1000px) { .wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cam { position: relative; aspect-ratio: 16 / 10; border-radius: 8px; overflow: hidden; background: #000; border: 0; padding: 0; box-shadow: 0 0 0 1px var(--rule); text-align: start; max-width: 100%; }
+.cam.air { box-shadow: 0 0 0 2px var(--onair); }
+.cam.cheer { box-shadow: 0 0 0 2px var(--gold); }
+.cam.air.cheer { box-shadow: 0 0 0 2px var(--onair), 0 0 0 4px var(--gold); }
+.cam .tg { position: absolute; top: 6px; inset-inline-start: 7px; font-family: var(--f-mono); font-size: 10px; font-weight: 600; background: var(--sub-bg); padding: 1px 5px; border-radius: 3px; z-index: 2; display: flex; gap: 5px; align-items: center; }
+.cam .tg b { color: var(--onair); font-weight: 600; }
+.cam .tg .rec { width: 6px; height: 6px; border-radius: 50%; background: var(--onair); display: inline-block; }
+.cam .ag { position: absolute; top: 6px; inset-inline-end: 7px; font-family: var(--f-mono); font-size: 10.5px; background: var(--sub-bg); padding: 1px 5px; border-radius: 3px; z-index: 2; }
+.cam .lo { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 14px 8px 6px; background: linear-gradient(to top, rgba(5,9,11,.86), rgba(5,9,11,0)); display: grid; }
+.cam .lo b { font-size: 12.5px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam .lo span { font-size: 11px; color: var(--ink2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam .gone { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; text-align: center; background: rgba(8,12,14,.35); font-size: 12px; color: var(--loss); padding: 8px; }
+.cam.dead canvas { filter: grayscale(.7) brightness(.75); }
+.cam .ch { position: absolute; inset-inline-end: 7px; bottom: 28px; z-index: 2; font-size: 10.5px; color: var(--gold); font-weight: 600; background: var(--sub-bg); padding: 0 5px; border-radius: 3px; }
+
+.more { padding-block: 18px 10px; display: grid; gap: 10px; }
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; }
+.feed { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow: auto; }
+.feed li { padding: 8px 14px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; font-size: 13.5px; }
+.feed li:first-child { border-top: 0; }
+.feed .t { font-family: var(--f-mono); font-size: 11.5px; color: var(--ink3); }
+.feed .k { color: var(--onair); font-family: var(--f-mono); font-size: 11px; margin-inline-end: 6px; }
+.feed li.death { color: var(--loss); }
+.cmp { padding: 12px 14px; display: grid; gap: 10px; }
+.cmp label { font-size: 13px; color: var(--ink2); }
+.cmp input { width: 100%; accent-color: var(--stamp); }
+.cmpl { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cmpl li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: center; }
+.cmpl .th { position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: #000; }
+.cmpl .tx { font-size: 13px; min-width: 0; }
+.cmpl .tx b { display: block; }
+.cmpl .tx em { font-style: normal; color: var(--stamp); }
+.cmpl .tx .none { color: var(--ink3); }
+footer { color: var(--ink3); font-size: 12.5px; padding-block: 10px 20px; }
+footer p { margin: 0 0 6px; max-width: 75ch; }
+footer .langs a { color: var(--ink2); text-decoration: none; }
+footer .langs a[aria-current] { color: var(--ink); font-weight: 600; }
+
+.ticker { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; background: var(--panel); border-top: 1px solid var(--rule); height: calc(34px + env(safe-area-inset-bottom, 0px)); padding-bottom: env(safe-area-inset-bottom, 0px); display: grid; grid-template-columns: auto 1fr; align-items: center; overflow: hidden; }
+.ticker .lb { font-family: var(--f-mono); font-size: 11px; font-weight: 600; background: var(--onair); color: var(--onair-ink); height: 34px; display: grid; place-items: center; padding: 0 10px 0 max(10px, env(safe-area-inset-left, 0px)); }
+.ticker .tr { overflow: hidden; white-space: nowrap; position: relative; height: 34px; direction: ltr; }
+.ticker .tr span { position: absolute; top: 0; left: 0; line-height: 34px; padding-left: 100%; font-size: 13px; color: var(--ink2); animation: crawl var(--dur, 40s) linear infinite; unicode-bidi: plaintext; }
+@keyframes crawl { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(48px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--room); padding: 6px 14px; border-radius: 999px; z-index: 30; font-size: 13px; }
+
+.veil { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; display: grid; align-items: end; justify-items: center; }
+.sheet { background: var(--room); width: min(820px, 100%); max-height: min(92vh, 100%); overflow: auto; border-radius: 14px 14px 0 0; border: 1px solid var(--rule); display: flex; flex-direction: column; gap: 12px;
+  padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.sheet > * { flex-shrink: 0; }
+@media (min-width: 840px) { .veil { align-items: center; } .sheet { border-radius: 14px; max-height: 90vh; } }
+.sh-mon { position: relative; aspect-ratio: 16 / 7; border-radius: 8px; overflow: hidden; background: #000; }
+.sh-top { display: flex; justify-content: space-between; gap: 10px; align-items: start; }
+.sh-top h2 { font-family: var(--f-display); font-size: 24px; margin: 0; line-height: 1.15; overflow-wrap: anywhere; }
+.sh-top p { margin: 2px 0 0; color: var(--ink2); font-size: 13.5px; }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 8px; }
+.kv div { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 7px 10px; min-width: 0; }
+.kv small { display: block; font-size: 11px; color: var(--ink3); }
+.kv b { font-family: var(--f-mono); font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.box { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px; display: grid; gap: 8px; min-width: 0; }
+.box h3 { margin: 0; font-size: 14px; }
+.note { margin: 0; font-size: 12px; color: var(--ink3); }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--ink3); font-family: var(--f-mono); font-size: 10.5px; }
+.tip { font-size: 12.5px; font-family: var(--f-mono); color: var(--ink2); min-height: 1.4em; margin: 0; }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 9em) 1fr minmax(0, 6.5em); gap: 8px; align-items: center; font-size: 12.5px; }
+.bars li .v { font-family: var(--f-mono); font-size: 12px; text-align: end; }
+.bars .track { position: relative; height: 10px; direction: ltr; }
+.bars .track::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--rule); }
+.bars .track i { position: absolute; top: 0; height: 10px; border-radius: 4px; }
+.declist, .rec { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.declist li { border-top: 1px solid var(--rule); padding-top: 8px; display: grid; gap: 3px; }
+.declist li:first-child { border-top: 0; padding-top: 0; }
+.declist .a, .rec .a { font-family: var(--f-mono); font-size: 11.5px; color: var(--ink3); }
+.declist .ch { font-size: 13px; color: var(--ink2); }
+.declist .ch .p { color: var(--stamp); font-weight: 700; }
+.declist .vo { font-size: 13px; font-style: italic; color: var(--ink); }
+.rec li { display: grid; grid-template-columns: 4.5em 1fr; gap: 8px; font-size: 13.5px; }
+.cardpv { border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; max-width: 420px; }
+.cardpv canvas { width: 100%; height: auto; display: block; }
+/* a picked camera's life beside the monitor (v0.9.75) */
+.stage.picked { grid-template-columns: minmax(0, 1fr) 360px; }
+.side .sheet { width: auto; max-height: min(80vh, 780px); border-radius: 10px; background: var(--panel); padding: 12px; gap: 10px; }
+.side .sheet .sh-top h2 { font-size: 20px; }
+.side .sheet .cn { font-family: var(--f-mono); font-size: 11px; color: var(--onair); letter-spacing: .06em; }
+.cam.pick { outline: 2px solid var(--ink); outline-offset: 2px; }
+.stage.picked .side > :not(.pickc) { display: none; }
+@media (min-width: 861px) { .stage.picked .side .sheet { max-height: var(--monH, 70vh); } }
+.mback { font-family: var(--f-body); letter-spacing: 0; font-weight: 500; font-size: 12px; padding: 3px 10px; }
+.mback::before { content: '‹ '; }
+html[dir="rtl"] .mback::before { content: '› '; }
+@media (max-width: 560px) { .bug { flex-wrap: wrap; max-width: 58%; row-gap: 6px; } }
+.mon { scroll-margin-top: 120px; }
+@media (max-width: 860px) { .stage { grid-template-columns: 1fr; } .stage.picked { grid-template-columns: 1fr; } .side { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } .side .pickc { grid-column: 1 / -1; } .side .sheet { max-height: none; } }
+@media (max-width: 560px) { .sub { bottom: 52px; width: 94%; } .picks { display: none; } .lower { max-width: 80%; bottom: 10px; } .feed li { grid-template-columns: 1fr; gap: 1px; } .cmpl li { grid-template-columns: 88px minmax(0, 1fr); } .bar .wrap { grid-template-columns: 1fr; } .ctl { justify-content: flex-start; } }
+@media (prefers-reduced-motion: reduce) { .live i, .sub .s2.think::after { animation: none; } .flash.go { animation: none; } .ticker .tr span { animation: none; padding-left: 12px; } }
+/* 이 삶의 결 (v0.9.72): the site's flower and four pairs, every life the same way */
+.gfl { display: inline-block; vertical-align: -3px; flex: none; }
+.cam .gf { position: absolute; top: 25px; inset-inline-end: 6px; z-index: 2; line-height: 0; }
+.cmpl .tx b .gfl { margin-inline-end: 5px; }
+.gli { display: flex; gap: 7px; align-items: center; }
+.gtop { display: flex; gap: 14px; align-items: center; margin-bottom: 8px; }
+.gtop small { color: var(--ink3); font-size: 12px; display: block; }
+.gname { font-size: 19px; display: block; margin: 2px 0; }
+.gcol { margin: 4px 0 0; font-size: 13px; color: var(--ink2); display: flex; align-items: center; gap: 6px; }
+.gcol i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 1px var(--rule); }
+.grows { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 9px; }
+.grows li { display: grid; grid-template-columns: minmax(4em, auto) 1fr minmax(4em, auto); gap: 3px 10px; align-items: center; font-size: 13px; }
+.grows li .gw:nth-child(3) { text-align: end; }
+.grows small { grid-column: 1 / -1; color: var(--ink3); font-size: 12px; text-align: center; }
+.gt { position: relative; height: 6px; background: var(--rule); border-radius: 3px; }
+.gt i { position: absolute; top: 50%; width: 12px; height: 12px; margin-top: -6px; margin-inline-start: -6px; border-radius: 50%; background: var(--ink); }
+.gturn { font-size: 13px; color: var(--ink2); margin: 6px 0; }
+.ghist { list-style: none; padding: 0; margin: 4px 0 10px; display: grid; gap: 4px; font-size: 13px; }
+.ghist .a { font-family: var(--f-mono); font-size: 11.5px; color: var(--ink3); margin-inline-end: 8px; }
+.gkey { font-size: 13px; color: var(--ink2); margin: 8px 0; }
+.gkey summary { cursor: pointer; color: var(--ink); }
+.gkey ul { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 3px; }
+/* sharing, the way on to 80억 분의 1 and 응원 불빛 (v0.9.74) */
+.intro { color: var(--ink2); font-size: 13.5px; margin: 12px auto 0; }
+/* the seasons' links under the opening line, from the second season (Nov 23 2026) */
+.seasons { color: var(--ink3, var(--ink2)); font-size: 13.5px; margin: 6px auto 0; }
+.seasons a { color: var(--ink2); text-decoration: underline; text-underline-offset: 3px; padding: 6px 2px; display: inline-block; }
+.seasons a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.mact { position: absolute; top: 36px; inset-inline-end: 10px; z-index: 3; display: flex; gap: 6px; }
+.mbtn { border: 1px solid rgba(255,255,255,.18); background: rgba(8,12,14,.62); color: var(--ink); border-radius: 999px; padding: 4px 10px; font-size: 12.5px; line-height: 1.3; backdrop-filter: blur(4px); }
+.mbtn:hover { background: rgba(26,36,40,.85); }
+.mbtn:focus-visible { outline: 2px solid var(--onair); outline-offset: 2px; }
+.lights { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
+.lights i { position: absolute; bottom: -10px; inset-inline-start: var(--x); width: 9px; height: 9px; border-radius: 50%; background: #FFE39A; box-shadow: 0 0 10px 4px rgba(255,214,120,.55); animation: slUp var(--d) ease-out forwards; }
+.lights i.me { background: #FFB3C6; box-shadow: 0 0 12px 5px rgba(255,120,160,.6); }
+@keyframes slUp { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-280px) scale(1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lights i { animation: slFade 2.5s ease-out forwards; bottom: 30%; } @keyframes slFade { 0% { opacity: 0; } 30% { opacity: 1; } 100% { opacity: 0; } } }
+.watch { margin: 2px 0 0; font-size: 12.5px; color: var(--onair); }
+.card.try p { margin: 0; font-size: 13px; color: var(--ink2); }
+.card.try .btn { justify-self: start; }
+.arrive { background: var(--panel2); border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; display: grid; gap: 8px; }
+.arrive p { margin: 0; font-size: 13.5px; }
+.arrive .btn { justify-self: start; }
+.tryl { margin: 14px 0 2px; font-size: 13px; }
+.tryl a { color: var(--ink2); }
+#mus.on { border-color: var(--onair); color: var(--onair); }
+/* 알림 받기 (push.js): a card right under the next broadcast's card (Jin, Nov 11 2026: "더 눈에 띄게"), still asking once, no pop-up */
+.pushl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.pushl label { white-space: nowrap; }
+.pushl .btn { padding: 4px 12px; font-size: 13px; }
+
+.card.pushc { display: flex; border-color: var(--onair); }
+.soon .card.pushc { max-width: 60ch; margin-top: 6px; }
+.card.pushc h2 { flex: 1 1 100%; color: var(--onair); }
+.card.pushc > span { flex: 1 1 100%; color: var(--ink2); font-size: 13px; line-height: 1.5; word-break: keep-all; }
+.card.pushc .btn.play { padding: 7px 16px; font-size: 14px; }
+.pushl > .pushs { flex: 1 1 100%; margin: 0; padding-inline-start: 22px; color: var(--ink2); font-size: 13px; line-height: 1.6; word-break: keep-all; }   /* an iPhone's four steps (v0.9.97) */
+.pushs li { margin: 2px 0; }
+.pushl .btn.busy { display: inline-flex; align-items: center; gap: 6px; }   /* waiting for the phone's question */
+.pushl .btn.busy::after { content: ""; width: .8em; height: .8em; border: 2px solid currentColor; border-inline-end-color: transparent; border-radius: 50%; }
+@media (prefers-reduced-motion: no-preference) { .pushl .btn.busy::after { animation: pushspin .7s linear infinite; } }
+@keyframes pushspin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body data-state="load">
+<div class="bar"><div class="wrap">
+  <div class="brand"><a class="home" href="/ko/?ref=show" data-go="home">‹ 80억 분의 1</a><span class="live"><i></i>ON AIR</span><span class="rr-tag">재방송</span><h1>80억 분의 10</h1><small id="subT">실제 사람이 아닌 시뮬레이션</small></div>
+  <div class="ctl"><span class="clock" id="clk">–</span>
+    <button class="btn" type="button" id="from0">처음부터</button>
+    <button class="btn" type="button" id="liveBtn" hidden>지금으로</button>
+    <button class="btn play" type="button" id="play">멈춤</button>
+    <button class="btn" type="button" id="mus" aria-pressed="false">♪ 음악</button>
+    <div class="speeds" role="group" aria-label="다시 보는 속도" id="speeds"><button type="button" data-s="1">실제</button><button type="button" data-s="60" class="on">1분=1시간</button><button type="button" data-s="360">1분=6시간</button><button type="button" data-s="1440">1분=하루</button></div>
+  </div>
+  <div class="scrub"><input type="range" id="scrub" min="0" max="1" step="any" value="0" aria-label="시즌 안에서 지난 장면으로 옮기기"><small id="scrubT"></small></div>
+</div></div>
+<p class="intro wrap" id="intro">같은 순간에 태어난 열 명의 일생을 다 함께 지켜봐요. 1년이 4시간, 결정마다 AI가 그 사람답게 골라요. 응원할 삶을 하나 골라 보세요.</p>
+<nav class="seasons wrap" id="seasons"><a href="/ko/show/?s=1" data-n="1">시즌 1</a> · <a href="/ko/show/?s=2" data-n="2">시즌 2</a></nav>
+<section class="soon wrap" id="soon"><h2>곧 방송해요</h2><p id="soonT"></p><p class="big" id="soonC"></p></section>
+<main>
+<div class="stage wrap">
+  <div class="mon scan" id="mon">
+    <canvas id="mainCv"></canvas>
+    <div class="bug"><span class="live"><i></i>ON AIR</span><span class="rr-tag">재방송</span><span class="cn" id="camNo">CAM 01</span><button class="mbtn mback" type="button" id="backAll" hidden>순회로 돌아가기</button></div>
+    <span class="tc" id="tc">–</span>
+    <div class="sub" id="sub" aria-live="polite"></div>
+    <div class="picks" id="picks"></div>
+    <div class="lower" id="lower"></div>
+    <div class="timer" id="timer"><i></i></div>
+    <div class="flash" id="flash"></div>
+    <div class="lights" id="lights" aria-hidden="true"></div>
+    <div class="mact"><button class="mbtn" type="button" id="mLight">✦ 응원</button><button class="mbtn" type="button" id="mShare" aria-label="이 장면 공유">↗ 공유</button></div>
+  </div>
+  <div class="side">
+    <div class="pickc" id="pickBox" hidden></div>
+    <div class="card" id="nextCard"><h2>다음 결정까지</h2><span class="big" id="nextIn">–</span><p id="year">–</p><p class="watch" id="watchN" hidden></p></div>
+    <div class="card pushl pushc" id="pushLine" hidden></div>
+    <div class="card"><h2>응원하는 삶</h2><div class="cheers" id="cheers"></div><p id="cheerTip">카메라를 눌러 응원할 삶을 정해요.</p></div>
+    <div class="card"><h2>더 보기</h2><div class="row"><button class="btn" type="button" id="bFeed">다시보기</button><button class="btn" type="button" id="bCmp">같은 나이 비교</button><button class="btn play" type="button" id="bScene">이 장면 공유</button></div></div>
+    <div class="card try"><h2>나는 어디서 태어날까?</h2><p>지금 이 순간 태어나는 아기 중 한 명이 되어, 80억 분의 1에서 한 번의 삶을 살아 봐요.</p><a class="btn play" href="/ko/?ref=show" data-go="home">80억 분의 1에서 태어나 보기 ›</a></div>
+  </div>
+</div>
+<section class="wrap" aria-labelledby="hWall"><div class="wallh"><h2 id="hWall">카메라 열 대</h2><p>눌러서 그 삶으로 들어가요.</p></div><div class="wall" id="wall"></div></section>
+<section class="more wrap">
+  <div class="panel" id="pFeed" hidden><ul class="feed" id="feed"></ul></div>
+  <div class="panel" id="pCmp" hidden><div class="cmp"><label for="ageR" id="ageL"></label><input type="range" id="ageR" min="0" max="0" value="0"><ul class="cmpl" id="cmpl"></ul></div></div>
+</section>
+</main>
+<footer class="wrap">
+  <p>이 열 명은 실제 사람이 아니에요. 1in8b Engine이 177개 나라와 지역의 실제 통계로 살린 삶이에요.</p><p>시즌은 엔진이 미리 살려 두었고, 결정마다 AI(Claude)가 그 사람의 처지만 보고 고르며 속마음 한 줄을 남겼어요. 정해진 시각에 모두 함께 봐요. 앞으로 감기는 없어요.</p><p>열 명은 저마다 조금씩 다른 기울기를 타고나요. 그 기울기는 고르는 AI만 알고, 화면에는 살아오며 쌓인 &#x27;이 삶의 결&#x27;이 열여덟 살부터 보여요. 어느 쪽도 더 나은 삶은 아니에요.</p>
+  <p><a href="/ko/?ref=show" data-go="home">80억 분의 1에서 내 삶 살아 보기</a> · <a href="/ko/api/" data-go="api">1in8b Engine으로 만들었어요</a> · <a href="/ko/about/">1in8b.life</a></p>
+  <p class="langs"><a href="/en/show/" hreflang="en" lang="en">English</a> · <a href="/ko/show/" hreflang="ko" lang="ko" aria-current="page">한국어</a> · <a href="/ja/show/" hreflang="ja" lang="ja">日本語</a> · <a href="/zh/show/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="/vi/show/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/fr/show/" hreflang="fr" lang="fr">Français</a> · <a href="/th/show/" hreflang="th" lang="th">ไทย</a> · <a href="/es/show/" hreflang="es" lang="es">Español</a> · <a href="/de/show/" hreflang="de" lang="de">Deutsch</a> · <a href="/pt/show/" hreflang="pt" lang="pt">Português</a> · <a href="/ru/show/" hreflang="ru" lang="ru">Русский</a> · <a href="/tr/show/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/id/show/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/it/show/" hreflang="it" lang="it">Italiano</a> · <a href="/ar/show/" hreflang="ar" lang="ar">العربية</a> · <a href="/fa/show/" hreflang="fa" lang="fa">فارسی</a> · <a href="/uk/show/" hreflang="uk" lang="uk">Українська</a> · <a href="/pl/show/" hreflang="pl" lang="pl">Polski</a> · <a href="/hi/show/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/cs/show/" hreflang="cs" lang="cs">Čeština</a></p>
+</footer>
+<div class="ticker" aria-hidden="true"><span class="lb">지금 이 순간</span><div class="tr"><span id="crawl"></span></div></div>
+<div class="veil" id="veil" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="application/json" id="showText">{"title": "80억 분의 10 · 같은 순간에 태어난 열 명의 일생", "desc": "같은 날 세상에 온 아기 열 명이 각자의 삶을 끝까지 사는 모습을 다 함께 지켜봐요. 실제 사람이 아닌, 실제 통계로 살린 인생 시뮬레이션이에요.", "brand": "80억 분의 10", "season": "시즌 {n}", "sub": "실제 사람이 아닌 시뮬레이션", "live_btn": "지금으로", "from0": "처음부터", "to_end": "마지막 장면으로", "rr_tag": "재방송", "pause": "멈춤", "playb": "재생", "sp_label": "다시 보는 속도", "sp": ["실제", "1분=1시간", "1분=6시간", "1분=하루"], "scrub_label": "시즌 안에서 지난 장면으로 옮기기", "len": "시즌 {d}", "so_far": "지금까지 {d}", "next_h": "다음 결정까지", "cheer_h": "응원하는 삶", "cheer_tip": "카메라를 눌러 응원할 삶을 정해요.", "more_h": "더 보기", "feed_b": "다시보기", "cmp_b": "같은 나이 비교", "wall_h": "카메라 열 대", "wall_p": "눌러서 그 삶으로 들어가요.", "ticker": "지금 이 순간", "about1": "이 열 명은 실제 사람이 아니에요. 1in8b Engine이 177개 나라와 지역의 실제 통계로 살린 삶이에요.", "about2": "시즌은 엔진이 미리 살려 두었고, 결정마다 AI(Claude)가 그 사람의 처지만 보고 고르며 속마음 한 줄을 남겼어요. 정해진 시각에 모두 함께 봐요. 앞으로 감기는 없어요.", "api_link": "1in8b Engine으로 만들었어요", "home_link": "80억 분의 1에서 내 삶 살아 보기", "soon_h": "곧 방송해요", "before": "시즌 {n} 방송이 시작되면, 그 시각에 태어난 아기 열 명이 함께 세상에 와요.", "none": "첫 시즌을 준비하고 있어요.", "off": "지금은 불러올 수 없어요. 잠시 후 다시 열어 주세요.", "in_hm": "{h}시간 {m}분 뒤 시작", "in_m": "{m}분 뒤 시작", "day": "{d}일째 {t}", "d_days": "{n}일", "d_hm": "{h}시간 {m}분", "d_m": "{m}분", "cam_end": "이 카메라는 여기까지예요", "newborn": "갓 태어남", "growing": "집에서 자라는 중", "partner": "배우자", "kids": "아이 {n}", "cam_aria": "{name}의 카메라", "cheer": "이 삶 응원하기", "cheering": "응원 중", "gone": "{a}세에 떠났어요", "age": "{a}세", "thinking": "고민 중", "after": "{a}세의 선택", "end1": "열 명의 삶이 모두 끝났어요", "end2": "시즌 {n} · 끝", "quiet": "평범한 하루가 흘러가요", "patrol": "카메라 순회 중", "year": "{y}년 · 모두 {a}세 · {n}명 살아 있음", "crawl0": "열 명이 같은 날 세상에 왔어요.", "choice": "결정", "nothing": "아직 일어난 일이 없어요.", "cmp_l": "{a}세에 열 명이 받은 선택 (돈은 넣지 않아요)", "cmp_none": "이 나이에는 결정이 없었어요", "chart_none": "열다섯 살부터 순자산이 쌓여요.", "chart_h": "나이별 순자산", "chart_tip": "그래프를 눌러 그해를 봐요.", "t_dec": "결정 {n}", "t_money": "돈", "t_rec": "기록", "t_card": "응원 카드", "born_f": "{c}에서 태어난 여자", "born_m": "{c}에서 태어난 남자", "town": "도시", "village": "시골", "close": "닫기", "k_now": "지금", "k_edu": "배움", "k_fam": "가족", "k_stats": "건강 · 행복 · 관계", "edu": ["학교에 다니지 않음", "초등학교", "중학교", "고등학교", "대학교", "대학원"], "alone": "혼자", "with_par": "부모와", "no_dec": "아직 결정이 없어요.", "m_nw": "순자산", "m_inc": "한 해 소득", "m_cash": "현금(빚이면 -)", "m_home": "집", "none_v": "없음", "year_money": "{a}세 한 해의 돈", "year_money0": "한 해의 돈", "nwd": "그해 순자산 변화 {v} · 실제 물가로 맞춘 환산", "books_none": "열다섯 살부터 장부가 생겨요.", "money_note": "돈은 이 삶의 화면에서만 보여요. 카메라 벽, 비교 화면, 응원 카드에는 넣지 않아요.", "card_t": "나는 {name}의 삶을 응원해요", "card_born": "{c}에서 태어남", "card_chose": "{a}세에 ‘{c}’를 골랐어요", "card_foot": "실제 사람이 아닌 시뮬레이션 · 1in8b Engine", "card_note": "돈과 순위는 넣지 않아요.", "share": "공유하기", "copy": "글과 링크 복사", "save": "그림 저장", "copied": "복사했어요", "cur": ["KRW", 850], "grain_wait": "열여덟 살이 되면 이 삶의 결이 보이기 시작해요.", "grain_new": "{n}의 결이 보이기 시작했어요", "grain_hist": "지나온 결", "grain_sofar": "{a}세까지 살아온 결", "about3": "열 명은 저마다 조금씩 다른 기울기를 타고나요. 그 기울기는 고르는 AI만 알고, 화면에는 살아오며 쌓인 '이 삶의 결'이 열여덟 살부터 보여요. 어느 쪽도 더 나은 삶은 아니에요.", "share_scene": "이 장면 공유", "intro": "같은 순간에 태어난 열 명의 일생을 다 함께 지켜봐요. 1년이 4시간, 결정마다 AI가 그 사람답게 골라요. 응원할 삶을 하나 골라 보세요.", "rr_intro": "시즌 {n} 방송은 끝났어요. 같은 순간에 태어난 열 명의 일생을 처음부터 다시 볼 수 있어요. 응원할 삶을 하나 골라 보세요.", "link_intro": "같은 순간에 태어난 열 명의 일생을 생중계하는 인생 시뮬레이션이에요. 이 삶은 그중 한 명이에요.", "link_all": "열 명 모두 보기", "cheer_toast": "응원 카드가 준비됐어요. 친구에게 보내 보세요.", "try_h": "나는 어디서 태어날까?", "try_p": "지금 이 순간 태어나는 아기 중 한 명이 되어, 80억 분의 1에서 한 번의 삶을 살아 봐요.", "try_b": "80억 분의 1에서 태어나 보기", "hash": "#80억분의10", "watch_n": "지금 {n}명이 함께 보고 있어요", "light_b": "✦ 응원", "share_short": "↗ 공유", "music_b": "음악", "picked": "내가 고른 카메라", "auto_b": "순회로 돌아가기"}</script>
+<script src="/show/px.js?v=8f55d20ba8" defer></script>
+<script type="application/json" id="pushText">{"ask": "새 시즌이나 큰 새 기능, 연말 결산이 나올 때만 조용히 알려 드릴 수 있어요.", "on_b": "알림 받기", "no_b": "괜찮아요", "on_s": "알림을 받고 있어요.", "k_s": "새 시즌 시작", "k_y": "연말 결산 공개", "k_n": "큰 소식(새 기능)", "off_b": "알림 끄기", "off_s": "알림을 껐어요. 이 기기의 등록도 지웠어요.", "blocked": "이 기기의 설정에서 알림이 꺼져 있어요.", "fail": "알림을 켜지 못했어요. 잠시 뒤 다시 해 주세요.", "need": "알림은 허용해야 받을 수 있어요. 휴대폰이나 브라우저가 물으면 ‘허용’을 골라 주세요.", "ios": "아이폰과 아이패드에서는 이 사이트를 홈 화면에 추가해야 알림을 받을 수 있어요.", "ios_c": "크롬 주소창 오른쪽의 공유 버튼을 눌러요.", "ios_s": "사파리 화면 아래의 공유 버튼을 눌러요. 보이지 않으면 ··· 버튼을 먼저 눌러요.", "ios_o": "브라우저의 공유 버튼을 눌러요. 보이지 않으면 메뉴(···) 안에 있어요.", "ios_2": "목록을 내려 ‘홈 화면에 추가’를 고르고, 오른쪽 위의 ‘추가’를 눌러요.", "ios_3": "홈 화면에 생긴 80억 분의 1 아이콘으로 다시 열어요.", "ios_4": "거기서 ‘알림 받기’를 다시 눌러요.", "inapp": "이 앱 안의 화면에서는 알림을 받을 수 없어요. 앱의 ··· 메뉴에서 사파리나 크롬 같은 브라우저로 연 뒤, 거기서 ‘알림 받기’를 눌러요."}</script>
+<script src="/show/push.js?v=9cbfe10c7e" defer></script>
+<script src="/show/show.js?v=4061986cb5" defer></script>
+</body>
+</html>

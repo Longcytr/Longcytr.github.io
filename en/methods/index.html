@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods and validation · 1in8b Engine</title>
+<meta name="description" content="What the 1in8b Engine, the life simulation behind 1 in 8 Billion, rests on, how it is fitted to the data, how close it comes, what it leaves out, research editions and how to cite it.">
+<link rel="canonical" href="https://1in8b.life/en/methods/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#8C1D3C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="1 in 8 Billion">
+<meta property="og:url" content="https://1in8b.life/en/methods/">
+<meta property="og:title" content="Methods and validation · 1in8b Engine">
+<meta property="og:description" content="What the 1in8b Engine, the life simulation behind 1 in 8 Billion, rests on, how it is fitted to the data, how close it comes, what it leaves out, research editions and how to cite it.">
+<meta property="og:image" content="https://1in8b.life/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>.t{border-collapse:collapse;width:100%;table-layout:fixed;margin:10px 0 16px;font-size:.92em}.t td:first-child,.t th:first-child{width:38%}.t code{white-space:normal;word-break:break-all}.t td,.t a{white-space:normal;overflow-wrap:anywhere}.t th,.t td{border-bottom:1px solid #0002;padding:6px 8px;text-align:left;vertical-align:top}pre{background:#0000000d;padding:12px;border-radius:8px;overflow-x:auto;font-size:.85em;line-height:1.45}code{font-size:.92em;word-break:break-word}.beta{display:inline-block;font-size:.5em;border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}pre.pr{white-space:pre-wrap;word-break:break-word;font-size:.88em}ol li{margin:6px 0}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Methods and validation of the 1in8b Engine", "description": "What the 1in8b Engine, the life simulation behind 1 in 8 Billion, rests on, how it is fitted to the data, how close it comes, what it leaves out, research editions and how to cite it.", "url": "https://1in8b.life/en/methods/", "inLanguage": "en", "about": {"@type": "WebAPI", "name": "1in8b Engine API", "url": "https://1in8b.life/en/api/"}, "publisher": {"@type": "Organization", "name": "1in8b.life", "url": "https://1in8b.life/"}, "keywords": "life simulation, simulated life histories, demographic simulation, life course, synthetic population, UN World Population Prospects, validation, research editions, citation"}</script>
+<style>
+:root{--paper:#EBF0ED;--card:#F7FAF8;--ink:#13212A;--ink2:#4A5A61;--ink3:#5F6E72;--rule:#C7D2CE;--accent:#8C1D3C;--accent-ink:#fff;--stamp:#0F6E68}
+@media (prefers-color-scheme:dark){:root{--paper:#0D1316;--card:#141D21;--ink:#E1E9E6;--ink2:#A3B2AF;--ink3:#8A9A96;--rule:#2A383D;--accent:#E2678A;--accent-ink:#1B0910;--stamp:#4CC0AF;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:18px 16px}
+.brand{font:700 22px/1 Hahmlet,serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.brand em{font-style:normal;color:var(--accent)}
+.act{display:flex;align-items:center;gap:12px;flex:1;min-width:0;justify-content:flex-end}.langs{position:relative}.langs summary{list-style:none;cursor:pointer;color:var(--ink2);font-size:14px;font-weight:500;line-height:1;border:1px solid var(--rule);border-radius:999px;padding:9px 12px;white-space:nowrap;display:flex;gap:6px;align-items:center}.langs summary::-webkit-details-marker{display:none}.langs summary:hover{color:var(--ink)}.langs summary i{font-style:normal;font-size:11px}.langs[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}.langs .ll{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:5;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px;display:grid;grid-template-columns:repeat(2,max-content);gap:2px;box-shadow:0 8px 24px rgba(0,0,0,.14)}.langs .ll a{color:var(--ink2);font-size:14px;font-weight:500;line-height:1;text-decoration:none;border-radius:999px;padding:9px 12px;white-space:nowrap}.langs .ll a:hover{color:var(--ink)}.langs .ll a[aria-current=page]{background:var(--ink);color:var(--paper);font-weight:600}
+@media (max-width:560px){.top{padding:14px 16px}.langs summary{font-size:13.5px;padding:8px 10px}.brand{font-size:20px}}
+.go{background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:9px 16px;border-radius:4px;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
+h1{font:700 clamp(30px,7vw,44px)/1.2 Hahmlet,serif;letter-spacing:-.025em;margin:14px 0 10px}
+h2{font:700 21px/1.35 Hahmlet,serif;margin:34px 0 12px}
+.kicker{font-size:13px;color:var(--stamp);font-weight:600;letter-spacing:.02em}
+.lead{font-size:17px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.st{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.st b{display:block;font:700 22px/1.3 Hahmlet,serif}.st span{display:block;font-size:13px;color:var(--ink2)}.st small{display:block;font-size:12px;color:var(--ink3);margin-top:4px}
+.cta{display:block;margin:30px 0 6px;padding:18px 20px;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:4px}
+.cta p{margin:0 0 12px}.cta a.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:4px}
+ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.tags li{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:14px}
+.jump{display:flex;flex-wrap:wrap;gap:4px 16px;margin:4px 0 0;font-size:14.5px}.jump a{color:var(--ink2);white-space:nowrap}.jump a:hover{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:12px;color:var(--ink2);font-weight:600}
+.tw{overflow:visible}th{position:sticky;top:0;z-index:1;background:var(--paper);box-shadow:inset 0 -1px 0 var(--rule)}
+@media (max-width:860px){.tw{overflow:auto;max-height:78vh;-webkit-overflow-scrolling:touch}}
+footer{max-width:860px;margin:0 auto;padding:20px 16px 48px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/en/"><em>1</em> in 8 Billion</a><span class="act"><details class="langs"><summary lang="en">English<i aria-hidden="true">▾</i></summary><span class="ll"><a href="/en/methods/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ko/methods/" hreflang="ko" lang="ko">한국어</a><a href="/ja/methods/" hreflang="ja" lang="ja">日本語</a><a href="/zh/methods/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/vi/methods/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/fr/methods/" hreflang="fr" lang="fr">Français</a><a href="/th/methods/" hreflang="th" lang="th">ไทย</a><a href="/es/methods/" hreflang="es" lang="es">Español</a><a href="/de/methods/" hreflang="de" lang="de">Deutsch</a><a href="/pt/methods/" hreflang="pt" lang="pt">Português</a><a href="/ru/methods/" hreflang="ru" lang="ru">Русский</a><a href="/tr/methods/" hreflang="tr" lang="tr">Türkçe</a><a href="/id/methods/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/it/methods/" hreflang="it" lang="it">Italiano</a><a href="/ar/methods/" hreflang="ar" lang="ar">العربية</a><a href="/fa/methods/" hreflang="fa" lang="fa">فارسی</a><a href="/uk/methods/" hreflang="uk" lang="uk">Українська</a><a href="/pl/methods/" hreflang="pl" lang="pl">Polski</a><a href="/hi/methods/" hreflang="hi" lang="hi">हिन्दी</a><a href="/cs/methods/" hreflang="cs" lang="cs">Čeština</a></span></details><a class="go" href="/en/">Be born</a></span></header>
+<main>
+<p class="kicker">1in8b Engine · for research and teaching</p>
+<h1>Methods and validation</h1>
+<p class="lead">The 1in8b Engine is the life simulation behind <a href="/en/">1 in 8 Billion</a>. This page says what it rests on, how it is fitted to the data, how close it comes, what it leaves out, and how to cite it. The lives it makes follow real statistics, but they are simulated: not real people, records or forecasts. Say so wherever you use them.</p>
+
+<h2 id="model">What the engine does</h2>
+<p>It is a microsimulation that lives one person at a time, a year at a time, from birth to death. A birth is drawn by the real share of births in 177 countries and territories (UN World Population Prospects 2024), with a sex, a town or village, a family and its place among the country's income fifths. Each year, what can happen (illness and death, school and its end, work, pay and its changes, a partner, children, a move abroad, fleeing, disasters, the history of that year in that place) happens at the rates the data gives for that country, that age and that person's situation. Choices are made by the person (on the site, by the reader; in the API, by the caller or by a policy of what most people choose); a choice moves the odds of what follows, it never decides it. Past years (1950 to 2025) live each year in the country as it was then; the coming world follows the UN's projections.</p>
+
+<h2 id="fit">How it is fitted</h2>
+<ul>
+<li><b>Mortality.</b> Death rates by age, sex and cause start from the WHO Global Health Estimates and the UN's life tables, and each country's levels are fitted so that simulated life expectancy at birth meets the UN's for that country (the table below). A life's own circumstances (its income fifth, smoking, where it lives) move its risk up or down around that level.</li>
+<li><b>Schooling.</b> The chance of finishing each stage comes from UNESCO's completion rates (UIS) and UNDP's education figures by country, and from the family's income fifth and town or village where the data says how much they matter.</li>
+<li><b>Work and income.</b> Jobs are offered by the country's sectors (World Bank WDI, ILO) and the person's schooling; incomes are fitted so that a working life's place in its country's income distribution comes out as the data's.</li>
+<li><b>Families and moves.</b> Marriage and births follow each country's ages and rates (UN WPP); moves abroad follow the UN's migrant stock, and fleeing follows the wars and disasters of each place and year.</li>
+</ul>
+<p>These checks are run again whenever a change touches what they measure, and a change that moves the outcomes away from the data is fixed in the mechanism, not in the check.</p>
+
+<h2 id="close">How close it comes</h2>
+<p>Measured on engine 0.9.52, 2026-11-06, with choices made as most people would.</p>
+<h3>Life expectancy at birth (years), 400 lives each</h3>
+<table class="t"><tr><th>country</th><th>simulated</th><th>UN WPP 2024</th><th>difference</th></tr><tr><td>Nigeria</td><td>54.9</td><td>54.5</td><td>+0.4</td></tr><tr><td>Ethiopia</td><td>68.5</td><td>67.3</td><td>+1.2</td></tr><tr><td>India</td><td>72.2</td><td>72.0</td><td>+0.2</td></tr><tr><td>Egypt</td><td>71.2</td><td>71.6</td><td>-0.4</td></tr><tr><td>Brazil</td><td>75.3</td><td>75.8</td><td>-0.5</td></tr><tr><td>Mexico</td><td>73.9</td><td>75.1</td><td>-1.2</td></tr><tr><td>China</td><td>77.0</td><td>77.9</td><td>-0.9</td></tr><tr><td>United States</td><td>78.5</td><td>79.3</td><td>-0.8</td></tr><tr><td>Germany</td><td>82.5</td><td>81.4</td><td>+1.1</td></tr><tr><td>South Korea</td><td>83.6</td><td>84.3</td><td>-0.7</td></tr><tr><td>Japan</td><td>85.1</td><td>84.7</td><td>+0.4</td></tr><tr><td>Lesotho</td><td>56.3</td><td>57.4</td><td>-1.1</td></tr></table>
+<h3>Schooling finished, of 2,000 lives drawn by today's births</h3>
+<table class="t"><tr><th>stage</th><th>simulated</th><th>data (births-weighted)</th></tr><tr><td>primary or more</td><td>82.9%</td><td>82.8%</td></tr><tr><td>lower secondary or more</td><td>70.9%</td><td>72.0%</td></tr><tr><td>upper secondary or more</td><td>51.0%</td><td>51.3%</td></tr><tr><td>university or more</td><td>24.5%</td><td>25.0%</td></tr></table>
+<h3>Where the working lives worked, by sector</h3>
+<table class="t"><tr><th>sector</th><th>simulated</th><th>data (births-weighted)</th></tr><tr><td>agriculture</td><td>31.5%</td><td>35.1%</td></tr><tr><td>industry</td><td>21.9%</td><td>19.9%</td></tr><tr><td>services</td><td>46.6%</td><td>45.0%</td></tr></table>
+<p>Of the same 2,000 lives, 4.2% ever lived abroad and 2.1% ever had to flee. These numbers move a little from run to run; a sample of a few hundred lives differs from the data by chance alone.</p>
+
+<h2 id="limits">What it leaves out, and where to be careful</h2>
+<ul>
+<li>It is not a forecast and not a measurement. A finding about simulated lives is a finding about the model; compare it with real data before saying anything about the world.</li>
+<li>Rates are mostly national averages, split by sex, age, income fifth and town or village where the data allows. Differences within a country (its regions, its groups) are only as fine as the data the engine has.</li>
+<li>The links between events (how a loss changes the years after it, how a choice changes the odds) are kept simple and drawn from published studies where they exist; many are estimates.</li>
+<li>Some figures are told in a life's record as facts with their source; those marked as estimates are estimates.</li>
+<li>The engine changes almost every day as readers report what does not match the world. For work that must be run again, use a research edition.</li>
+</ul>
+
+<h2 id="editions">Research editions</h2>
+<p>Each May and November the engine as it is then is frozen and kept for a year. Add <code>engine=</code> and its name to a call of <a href="/en/api/">/api/v1/life or /api/v1/simulate</a>, and the same calls with the same <code>seed</code> give the same answers to anyone, as long as the edition is kept. The answer's <code>meta</code> says the edition and the line to cite. The record comes in English or Korean.</p>
+<ul><li><code>engine=2026-11</code>: engine 0.9.52, kept until the end of the month before 2027-11</li></ul>
+<pre tabindex="0">curl -H 'Authorization: Bearer k8b_…' 'https://1in8b.life/api/v1/simulate?country=NGA,KOR&amp;n=200&amp;seed=7&amp;engine=2026-11'</pre>
+<p>Research at a university or an institute, teaching and other uses that make no money can have a larger plan free for a year: write to <a href="mailto:contact@1in8b.life">contact@1in8b.life</a> from the address the key goes to, saying who you are and what the work is.</p>
+
+<h2 id="cite">How to cite</h2>
+<p>1in8b Engine, research edition 2026-11 (engine version as given in <code>meta.engine</code>). 1 in 8 Billion. https://1in8b.life/en/methods/ (accessed on the date you used it).</p>
+<pre tabindex="0">@software{one_in_8_billion_engine,
+  title        = {1in8b Engine: the life simulation behind 1 in 8 Billion},
+  author       = {{Jin&#x27;s Earth}},
+  year         = {2026},
+  version      = {research edition 2026-11},
+  url          = {https://1in8b.life/en/methods/},
+  note         = {Simulated lives following real statistics; not real people, records or forecasts}
+}</pre>
+
+<h2 id="teach">For teaching</h2>
+<p>In a class, students can live a life each in the classroom edition, with a guide, a lab (five children born the same day in five countries, a child born in the same country in five decades, hundreds of today's babies beside the real figures, a guess from the start of a life against how 300 such lives went, and the class's own lives gathered from short codes) and a worksheet: <a href="/en/edu/">the guide for teachers</a>. For a seminar, the API's free key is enough for a class (about 600 lives a month), and its answers can be compared with what students predicted.</p>
+
+</main>
+<footer><p><a href="/en/">1 in 8 Billion</a> · <a href="/en/about/">About</a> · <a href="/en/c/">All 177 countries and territories</a> · <a href="/ko/methods/" hreflang="ko" lang="ko">한국어</a> · <a href="/ja/methods/" hreflang="ja" lang="ja">日本語</a> · <a href="/zh/methods/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="/vi/methods/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/fr/methods/" hreflang="fr" lang="fr">Français</a> · <a href="/th/methods/" hreflang="th" lang="th">ไทย</a> · <a href="/es/methods/" hreflang="es" lang="es">Español</a> · <a href="/de/methods/" hreflang="de" lang="de">Deutsch</a> · <a href="/pt/methods/" hreflang="pt" lang="pt">Português</a> · <a href="/ru/methods/" hreflang="ru" lang="ru">Русский</a> · <a href="/tr/methods/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/id/methods/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/it/methods/" hreflang="it" lang="it">Italiano</a> · <a href="/ar/methods/" hreflang="ar" lang="ar">العربية</a> · <a href="/fa/methods/" hreflang="fa" lang="fa">فارسی</a> · <a href="/uk/methods/" hreflang="uk" lang="uk">Українська</a> · <a href="/pl/methods/" hreflang="pl" lang="pl">Polski</a> · <a href="/hi/methods/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/cs/methods/" hreflang="cs" lang="cs">Čeština</a> · <a href="/en/privacy/">Privacy policy</a></p>
+<p>Sources: UN World Population Prospects 2024 (births, population, life expectancy, fertility), UN IGME (child mortality), WHO and UN MMEIG (maternal mortality, tobacco, road deaths), UNDP and UNESCO (education), World Bank (income, inequality, internet use, health spending), ILO (employment in agriculture), UN-Habitat (urbanization), UNAIDS (HIV), UNODC (homicide), UNICEF (child marriage), World Happiness Report 2024. A few values without recent data are estimates filled in from regional averages.</p></footer>
+</body>
+</html>

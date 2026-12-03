@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人生シミュレーションAPI · 1in8b Engine (ベータ)</title>
+<meta name="description" content="実際の統計にしたがって177の国と地域の人生をつくる人生シミュレーションAPIです。ひとりの一生、条件ごとの見通し、いま生きている人を、アプリ、研究、授業、企業のコンテンツに使えます。無料プランがあり、コードが書けなくてもAIでつくれます。">
+<link rel="canonical" href="https://1in8b.life/ja/api/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#8C1D3C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="80億分の1">
+<meta property="og:url" content="https://1in8b.life/ja/api/">
+<meta property="og:title" content="人生シミュレーションAPI · 1in8b Engine (ベータ)">
+<meta property="og:description" content="実際の統計にしたがって177の国と地域の人生をつくる人生シミュレーションAPIです。ひとりの一生、条件ごとの見通し、いま生きている人を、アプリ、研究、授業、企業のコンテンツに使えます。無料プランがあり、コードが書けなくてもAIでつくれます。">
+<meta property="og:image" content="https://1in8b.life/og/api/ja.png?v=23e34b4fe4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ko" href="https://1in8b.life/ko/api/">
+<link rel="alternate" hreflang="en" href="https://1in8b.life/en/api/">
+<link rel="alternate" hreflang="ja" href="https://1in8b.life/ja/api/">
+<link rel="alternate" hreflang="zh-Hant" href="https://1in8b.life/zh/api/">
+<link rel="alternate" hreflang="vi" href="https://1in8b.life/vi/api/">
+<link rel="alternate" hreflang="fr" href="https://1in8b.life/fr/api/">
+<link rel="alternate" hreflang="th" href="https://1in8b.life/th/api/">
+<link rel="alternate" hreflang="es" href="https://1in8b.life/es/api/">
+<link rel="alternate" hreflang="de" href="https://1in8b.life/de/api/">
+<link rel="alternate" hreflang="pt" href="https://1in8b.life/pt/api/">
+<link rel="alternate" hreflang="ru" href="https://1in8b.life/ru/api/">
+<link rel="alternate" hreflang="tr" href="https://1in8b.life/tr/api/">
+<link rel="alternate" hreflang="id" href="https://1in8b.life/id/api/">
+<link rel="alternate" hreflang="it" href="https://1in8b.life/it/api/">
+<link rel="alternate" hreflang="ar" href="https://1in8b.life/ar/api/">
+<link rel="alternate" hreflang="fa" href="https://1in8b.life/fa/api/">
+<link rel="alternate" hreflang="uk" href="https://1in8b.life/uk/api/">
+<link rel="alternate" hreflang="pl" href="https://1in8b.life/pl/api/">
+<link rel="alternate" hreflang="hi" href="https://1in8b.life/hi/api/">
+<link rel="alternate" hreflang="cs" href="https://1in8b.life/cs/api/">
+<link rel="alternate" hreflang="x-default" href="https://1in8b.life/en/api/">
+<style>.t{border-collapse:collapse;width:100%;table-layout:fixed;margin:10px 0 16px;font-size:.92em}.t td:first-child,.t th:first-child{width:38%}.t code{white-space:normal;word-break:break-all}.t td,.t a{white-space:normal;overflow-wrap:anywhere}.t th,.t td{border-bottom:1px solid #0002;padding:6px 8px;text-align:left;vertical-align:top}pre{background:#0000000d;padding:12px;border-radius:8px;overflow-x:auto;font-size:.85em;line-height:1.45}code{font-size:.92em;word-break:break-word}.beta{display:inline-block;font-size:.5em;border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}pre.pr{white-space:pre-wrap;word-break:break-word;font-size:.88em}ol li{margin:6px 0}</style><style>.try-cta{background:#0000000a;border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px}</style><style>.plans[hidden],.pcard[hidden]{display:none!important}.plans{margin:22px 0 8px}.plans h2{margin-bottom:4px}.pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 10px}.pcard{display:flex;flex-direction:column;background:var(--card,#F7FAF8);border:1px solid var(--rule,#C7D2CE);border-radius:10px;padding:16px 16px 14px}.pcard h3{margin:0;font-size:1.05em}.pcard .pfor{margin:0 0 10px;color:var(--ink2,#4A5A61);font-size:.9em}.pcard .pprice{margin:6px 0 4px;font-size:.95em;color:var(--ink2,#4A5A61)}.pcard .pprice b{font-size:1.9em;color:var(--ink,#13212A);letter-spacing:-.01em}.pcard ul{margin:0 0 14px;padding-inline-start:18px;font-size:.9em}.pcard li{margin:3px 0}.pcard .pbtn{margin-top:auto;display:block;text-align:center;background:var(--accent,#8C1D3C);color:var(--accent-ink,#fff);text-decoration:none;font-weight:600;padding:11px 12px;border-radius:8px}.pcard .pbtn:hover{filter:brightness(1.08)}.pcard .pbtn:focus-visible{outline:2px solid var(--accent,#8C1D3C);outline-offset:2px}.pcard .pbtn2{background:transparent;color:var(--accent,#8C1D3C);border:1px solid var(--accent,#8C1D3C)}.pcard .pbtn+.pbtn{margin-top:8px}.pcard p.pyear{margin:0 0 8px;font-size:.88em;color:var(--ink2,#4A5A61)}.pcard p.pyear b{color:var(--ink,#13212A)}.puse{margin:6px 0 10px}.puse h3{margin:14px 0 4px;font-size:1em}.puse .t td:nth-child(2),.puse .t th:nth-child(2){width:24%;text-align:end}.puse .t td:nth-child(3),.puse .t th:nth-child(3){width:22%}.puse .t th{white-space:normal;overflow-wrap:anywhere;vertical-align:bottom}.puse .t td:first-child,.puse .t th:first-child{width:auto}.puse .unote{font-size:.86em;color:var(--ink2,#4A5A61);margin:4px 0 0}.plans .pnote{font-size:.86em;color:var(--ink2,#4A5A61)}pre[dir=ltr],.t code{direction:ltr;unicode-bidi:embed}.mcp{margin:22px 0 10px;padding:18px 18px 12px;border:2px solid var(--stamp,#0F6E68);border-radius:12px;background:var(--card,#F7FAF8)}.mcp h2{margin:0 0 4px}.mcp>p{margin:6px 0}.msteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 12px;padding:0;list-style:none}.mstep{background:var(--paper,#EBF0ED);border:1px solid var(--rule,#C7D2CE);border-radius:10px;padding:14px 14px 12px}.mstep .mn{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--stamp,#0F6E68);color:var(--paper,#fff);font-weight:700;font-size:.9em;margin-inline-end:6px}.mstep b{font-size:1em}.mstep p{margin:8px 0 0;font-size:.9em;color:var(--ink2,#4A5A61)}.maddr{display:block;margin:10px 0 0;padding:10px 12px;border-radius:8px;border:1px dashed var(--stamp,#0F6E68);background:var(--card,#F7FAF8);font:600 .95em/1.3 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink,#13212A);direction:ltr;text-align:left;white-space:nowrap;overflow-x:auto;-webkit-user-select:all;user-select:all}.mcp .mex{font-size:.92em}</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebAPI", "name": "1in8b Engine API", "alternateName": ["人生シミュレーションAPI", "1in8b Engine"], "description": "実際の統計にしたがって177の国と地域の人生をつくる人生シミュレーションAPIです。ひとりの一生、条件ごとの見通し、いま生きている人を、アプリ、研究、授業、企業のコンテンツに使えます。無料プランがあり、コードが書けなくてもAIでつくれます。", "url": "https://1in8b.life/ja/api/", "documentation": "https://1in8b.life/en/api/", "termsOfService": "https://1in8b.life/en/api/#terms", "inLanguage": "ja", "provider": {"@type": "Organization", "name": "1in8b.life", "url": "https://1in8b.life/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free plan", "url": "https://1in8b.life/en/api/#keys"}, "isAccessibleForFree": true}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "url": "https://1in8b.life/ja/api/", "mainEntity": [{"@type": "Question", "name": "1in8b Engine APIとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "実際の統計にしたがって177の国と地域の人生をつくる人生シミュレーションAPIです。ひとりの一生、条件ごとの見通し、いま生きている人を、アプリ、研究、授業、企業のコンテンツに使えます。無料プランがあり、コードが書けなくてもAIでつくれます。"}}, {"@type": "Question", "name": "会社や学校でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。80億分の1の世界は1in8b Engine APIで借りて、自分のコンテンツやサービスの中で使えます。教材、記事、キャンペーン、展示、物語の人物、AIアプリなどです。商用利用もでき出典を書くだけでよく、利益を目的としない研究・授業・非営利・報道は申請すれば無料です。くわしくはAPIの案内にあります。授業でこのサイトをそのまま使うなら先生向けの案内をご覧ください。"}}, {"@type": "Question", "name": "実在の人のデータですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。すべての人生は、国連、WHO、世界銀行などの公開統計にしたがってシミュレーションしたものです。実在の人や記録、予測ではありません。使うところでは、シミュレーションであることを示してください。"}}]}]</script>
+<style>
+:root{--paper:#EBF0ED;--card:#F7FAF8;--ink:#13212A;--ink2:#4A5A61;--ink3:#5F6E72;--rule:#C7D2CE;--accent:#8C1D3C;--accent-ink:#fff;--stamp:#0F6E68}
+@media (prefers-color-scheme:dark){:root{--paper:#0D1316;--card:#141D21;--ink:#E1E9E6;--ink2:#A3B2AF;--ink3:#8A9A96;--rule:#2A383D;--accent:#E2678A;--accent-ink:#1B0910;--stamp:#4CC0AF;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:18px 16px}
+.brand{font:700 22px/1 Hahmlet,serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.brand em{font-style:normal;color:var(--accent)}
+.act{display:flex;align-items:center;gap:12px;flex:1;min-width:0;justify-content:flex-end}.langs{position:relative}.langs summary{list-style:none;cursor:pointer;color:var(--ink2);font-size:14px;font-weight:500;line-height:1;border:1px solid var(--rule);border-radius:999px;padding:9px 12px;white-space:nowrap;display:flex;gap:6px;align-items:center}.langs summary::-webkit-details-marker{display:none}.langs summary:hover{color:var(--ink)}.langs summary i{font-style:normal;font-size:11px}.langs[open] summary{background:var(--ink);color:var(--paper);border-color:var(--ink)}.langs .ll{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:5;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px;display:grid;grid-template-columns:repeat(2,max-content);gap:2px;box-shadow:0 8px 24px rgba(0,0,0,.14)}.langs .ll a{color:var(--ink2);font-size:14px;font-weight:500;line-height:1;text-decoration:none;border-radius:999px;padding:9px 12px;white-space:nowrap}.langs .ll a:hover{color:var(--ink)}.langs .ll a[aria-current=page]{background:var(--ink);color:var(--paper);font-weight:600}
+@media (max-width:560px){.top{padding:14px 16px}.langs summary{font-size:13.5px;padding:8px 10px}.brand{font-size:20px}}
+.go{background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:9px 16px;border-radius:4px;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
+h1{font:700 clamp(30px,7vw,44px)/1.2 Hahmlet,serif;letter-spacing:-.025em;margin:14px 0 10px}
+h2{font:700 21px/1.35 Hahmlet,serif;margin:34px 0 12px}
+.kicker{font-size:13px;color:var(--stamp);font-weight:600;letter-spacing:.02em}
+.lead{font-size:17px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.st{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.st b{display:block;font:700 22px/1.3 Hahmlet,serif}.st span{display:block;font-size:13px;color:var(--ink2)}.st small{display:block;font-size:12px;color:var(--ink3);margin-top:4px}
+.cta{display:block;margin:30px 0 6px;padding:18px 20px;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:4px}
+.cta p{margin:0 0 12px}.cta a.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:4px}
+ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.tags li{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:14px}
+.jump{display:flex;flex-wrap:wrap;gap:4px 16px;margin:4px 0 0;font-size:14.5px}.jump a{color:var(--ink2);white-space:nowrap}.jump a:hover{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:12px;color:var(--ink2);font-weight:600}
+.tw{overflow:visible}th{position:sticky;top:0;z-index:1;background:var(--paper);box-shadow:inset 0 -1px 0 var(--rule)}
+@media (max-width:860px){.tw{overflow:auto;max-height:78vh;-webkit-overflow-scrolling:touch}}
+footer{max-width:860px;margin:0 auto;padding:20px 16px 48px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
+html[lang=ja] body{font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Noto Sans JP','Noto Sans CJK JP',Meiryo,system-ui,sans-serif}html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] .brand{font-family:'Hiragino Mincho ProN','Yu Mincho','YuMincho','Noto Serif JP','Noto Serif CJK JP',serif}</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/ja/">80億分の<em>1</em></a><span class="act"><details class="langs"><summary lang="ja">日本語<i aria-hidden="true">▾</i></summary><span class="ll"><a href="/en/api/" hreflang="en" lang="en">English</a><a href="/ko/api/" hreflang="ko" lang="ko">한국어</a><a href="/ja/api/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/zh/api/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/vi/api/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/fr/api/" hreflang="fr" lang="fr">Français</a><a href="/th/api/" hreflang="th" lang="th">ไทย</a><a href="/es/api/" hreflang="es" lang="es">Español</a><a href="/de/api/" hreflang="de" lang="de">Deutsch</a><a href="/pt/api/" hreflang="pt" lang="pt">Português</a><a href="/ru/api/" hreflang="ru" lang="ru">Русский</a><a href="/tr/api/" hreflang="tr" lang="tr">Türkçe</a><a href="/id/api/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/it/api/" hreflang="it" lang="it">Italiano</a><a href="/ar/api/" hreflang="ar" lang="ar">العربية</a><a href="/fa/api/" hreflang="fa" lang="fa">فارسی</a><a href="/uk/api/" hreflang="uk" lang="uk">Українська</a><a href="/pl/api/" hreflang="pl" lang="pl">Polski</a><a href="/hi/api/" hreflang="hi" lang="hi">हिन्दी</a><a href="/cs/api/" hreflang="cs" lang="cs">Čeština</a></span></details><a class="go" href="/ja/">生まれる</a></span></header>
+<main>
+
+<p class="kicker">1in8b Engine · 80億分の1を動かす人生シミュレーション</p>
+<h1>1in8b Engine API <span class="beta">ベータ</span></h1>
+<p class="lead"><a href="/ja/">80億分の1</a>では、いま生まれてくる赤ちゃんのひとりになって、一度きりの人生を最後まで生きます。生まれる場所は選べません。1in8b Engine APIは、その土台にあるエンジンをお貸しするものです。国や生まれた年などの条件を決めてたくさんの人生を一度に走らせ、人生がどう変わるかを統計で比べられます。コードが書けなくても大丈夫。AIに頼めば、自分だけの実験ページができあがります。</p>
+<p class="try-cta"><b>キーを受け取ったら、すぐに試せます。</b>コードなしにボタンだけでエンジンを呼び出す <a href="/ja/api/try/">1in8b Engine を試す</a> ページがあります。キーのメールのリンクを押すと、キーが入った状態で開きます。</p>
+<h2 id="org">企業や団体で使う</h2>
+<p>会社、学校、報道機関、団体も、自分のコンテンツやサービスの中で1in8b Engineを使えます。商用利用もでき、「1in8b Engine (1in8b.life)」と出典を書くだけです。</p>
+<ul><li><b>教育コンテンツ</b>：教材や学習アプリで「ほかの国に生まれていたら」を自分で生きてみる</li><li><b>記事とレポート</b>：読者が自分で生まれてみるインタラクティブ記事、国や時代を並べたグラフィック</li><li><b>キャンペーンと展示</b>：会社や団体のキャンペーンページ、博物館や展示会場のキオスク</li><li><b>物語の人物</b>：小説、映像、仮想世界に出てくる人たちの背景</li><li><b>多様性研修</b>：社員研修で、ほかの国の一年一年を選びながら生きてみる</li><li><b>AIアプリ</b>：MCPでAIアプリにつなぎ、会話の中で人生を呼び出す</li></ul>
+<p><b>長く使えるように</b>：v1のアドレスと項目はなくしません。半年ごとにエンジンを凍結した研究版があり、同じ結果をもう一度出せます。答えに実在の人はおらず、呼び出しに必要なのはキーだけです。</p>
+<p><b>できないこと</b>：実在の人についての判断（採用、保険、融資など）に使うこと、シミュレーションを予測や公式統計・市場データのように示すこと、答えでAIモデルを学習させること、APIの転売やキーの共有。くわしくは<a href="/en/api/#terms">規約</a>にあります。</p>
+<p><b>量と料金</b>：まず無料のキーで試し、使う量が増えたら<a href="#plans">料金プラン</a>に移れます。利益を目的としない研究・授業・非営利・報道は<a href="/en/api/#public">申請すれば無料</a>です。いちばん大きなプランより多く使うときや、決まった期間に大きく使うときは<a href="mailto:contact@1in8b.life">contact@1in8b.life</a>までお知らせください。</p>
+
+<section class="plans" id="plans">
+<h2>プラン</h2>
+<p>まずは無料のキーで始めて、もっと使いたくなったらプランを選んでください。</p>
+<div class="pcards"><div class="pcard"><h3>無料</h3><p class="pprice"><b>US$0</b></p><p class="pfor">エンジンを試して、ちょっと実験してみる</p><ul><li>1か月2,000ライフユニット</li><li>1回の呼び出しで、life は5人まで、simulate は60ユニットまで</li><li>1分に30回まで呼び出せます</li></ul><a class="pbtn pbtn2" href="mailto:api@1in8b.life">無料のキーをもらう</a></div><div class="pcard" data-plan="builder"><h3>ビルダー</h3><p class="pprice"><b>US$9</b> / 月</p><p class="pyear" data-plan="builder">または <b>US$90</b> / 年<span class="psave" data-plan="builder"> · 10か月分の価格で12か月</span></p><p class="pfor">ひとりで作るアプリや小さなプロジェクト</p><ul><li>1か月200,000ライフユニット</li><li>1回の呼び出しで、life は50人まで、simulate は400ユニットまで</li><li>1分に300回まで呼び出せます</li></ul><a class="pbtn" href="https://buy.stripe.com/bJecN6ck5cLfd0z7dz4ow1w" rel="nofollow">毎月購読する</a><a class="pbtn pbtn2 pyear" data-plan="builder" href="https://buy.stripe.com/8x2fZi5VHeTn9On55r4ow1J" rel="nofollow">1年購読する</a></div><div class="pcard" data-plan="studio"><h3>スタジオ</h3><p class="pprice"><b>US$69</b> / 月</p><p class="pyear" data-plan="studio">または <b>US$690</b> / 年<span class="psave" data-plan="studio"> · 10か月分の価格で12か月</span></p><p class="pfor">大きなプロジェクト、たくさんの人が暮らす世界</p><ul><li>1か月5,000,000ライフユニット</li><li>1回の呼び出しで、life は100人まで、simulate は400ユニットまで</li><li>1分に1,500回まで呼び出せます</li></ul><a class="pbtn" href="https://buy.stripe.com/14AfZi97T8uZ2lV9lH4ow1x" rel="nofollow">毎月購読する</a><a class="pbtn pbtn2 pyear" data-plan="studio" href="https://buy.stripe.com/9B6bJ2gAl26B5y71Tf4ow1K" rel="nofollow">1年購読する</a></div></div>
+<div class="puse"><h3>使い道で選ぶプラン</h3><table class="t"><tr><th>使い道</th><th>1か月のライフユニット</th><th>合うプラン</th></tr><tr><td><b>小説や漫画の登場人物</b>：50人について、1人ずつ4つの人生を引いて、選ぶ</td><td>200</td><td>無料</td></tr><tr><td><b>授業</b>：生徒30人が、4回の授業で5つずつの人生</td><td>600</td><td>無料</td></tr><tr><td><b>ユーザー1万人のアプリ</b>：1人が1か月に3つの人生</td><td>30,000</td><td>ビルダー</td></tr><tr><td><b>すべての国を巡る研究</b>：177の国と地域それぞれで、男女300の人生ずつ</td><td>106,200</td><td>ビルダー</td></tr><tr><td><b>ユーザー20万人のアプリ</b>：1人が1か月に3つの人生</td><td>600,000</td><td>スタジオ</td></tr><tr><td><b>生まれた年をまたぐ研究</b>：10か国で、1950〜2025年の76年それぞれに600の人生（過去の年は2ユニット）</td><td>912,000</td><td>スタジオ</td></tr></table><p class="unote">人生1つが1ユニットです（過去の年や来る世界に生まれた人生は2ユニット）。研究、授業、非営利団体、報道など、お金を稼がない公共の目的なら、ビルダーの規模を1年間無料で申請できます（<a href="/en/api/#public" hreflang="en">方法</a>）。</p></div>
+<p class="pnote">プランは購読です。StripeのLinkが販売者として、税金、領収書、解約を担当します。お支払いのあとは、キーを一度だけ表示するページに戻ります。そのアドレスにそれまで届いていたキーは使えなくなります（今月の使用量は引き継がれます）。いつでも解約でき、お支払い済みの期間の終わりまでは使えます。<span class="pyear-note"> 1年プランでも、ライフユニットは毎月、月払いと同じ量が新しく補充されます。</span>お支払いから30日以内なら、<a href="mailto:contact@1in8b.life">contact@1in8b.life</a>に連絡すると返金を受けられます。お支払いの情報はStripeにだけ残り、<a href="/en/api/#terms" hreflang="en">利用条件</a>は英語のページにあります。</p>
+<p class="pnote-cn" hidden>中国本土では、プランをAlipayで一度に買います。30日分と1年分があり、自動では更新されません。この販売では、運営者が販売者として税金、領収書、返金を担当します。お支払いのあとは、キーを一度だけ表示するページに戻り、そのアドレスにそれまで届いていたキーは使えなくなります（今月の使用量は引き継がれます）。同じプランをもう一度買うと、残りの期間のあとに続けて加算され、期間が終わるとキーは無料プランに戻ります。キーをなくしたときは、お支払いに使ったアドレスから<a href="mailto:api@1in8b.life">api@1in8b.life</a>にメールをください。お支払いから30日以内なら、<a href="mailto:contact@1in8b.life">contact@1in8b.life</a>に連絡すると返金を受けられます。お支払いの情報はStripeにだけ残り、<a href="/en/api/#terms" hreflang="en">利用条件</a>は英語のページにあります。</p>
+</section>
+<section class="mcp" id="mcp">
+<h2>AIアプリにそのままつなぐ（MCP）</h2>
+<p>Claude のようなAIアプリにコネクタとして追加すると、コードもファイルもなしに会話だけでエンジンを使えます。三つの手順で済みます。</p>
+<ol class="msteps"><li class="mstep"><span class="mn">1</span><b>無料キーをもらう</b><p><a href="mailto:api@1in8b.life">api@1in8b.life</a> に何か一通メールを送ると、すぐにキーが返信で届きます。</p></li><li class="mstep"><span class="mn">2</span><b>カスタムコネクタを追加</b><p>Claude（ウェブ・デスクトップ）の設定 → コネクタで「カスタムコネクタを追加」を押し、下のアドレスを入れます。ほかのAIアプリでも、MCPコネクタのメニューに同じアドレスを入れれば使えます。</p><code class="maddr" dir="ltr" tabindex="0">https://1in8b.life/mcp</code></li><li class="mstep"><span class="mn">3</span><b>キーを一度だけ貼る</b><p>「連携」を押すと 1in8b.life のページが開きます。そこにキーを一度貼り付ければ完了です。キーがAIアプリに渡ることはありません。</p></li></ol>
+<p class="mex">あとは「1950年に韓国で生まれたおばあさんから三世代を生きて」「1960年と今日のインドの子どもたちを比べて」のように話しかけるだけです。呼び出すたびに、キーのユニットを使います。</p>
+</section>
+<h2 id="build">プロジェクトで使う</h2>
+<ul><li><b>NPCと仮想世界:</b> いま生きている人（<code>/person</code>）を町の住人に。仕事、家族、生きてきた歴史がついてきます。<code>/live</code> を1回呼べば10人が1年を生きます。</li><li><b>アプリとインタラクティブ・ストーリー:</b> <code>/live</code> が決断をひとつ、世界の確率と一緒に届けます。画面はあなたが作り、選ぶのはその人です。</li><li><b>AIの評価と研究:</b> 住んでいる場所の割合で選んだ人々でAIを試したり、条件を分けて人生を比べたり。結果はシミュレーションだと必ず明記してください。</li><li><b>授業と歴史:</b> 1950年以降のどの年にも生まれてみられます。毎年、その頃の国と、人々に届いた歴史がついてきます。</li><li>すべての呼び出しと条件は<a href="/en/api/">英語の説明書</a>に、AIツール向けの仕様は <code>/api/v1/openapi.json</code> にあります。</li></ul>
+<h2 id="ai">コードなしで、AIと使ってみる</h2>
+<ol><li><b>キーをもらう：</b><a href="mailto:api@1in8b.life">api@1in8b.life</a> に何でもいいのでメールを送ると、無料のキーがすぐ返信で届きます。キーは <code>k8b_</code> で始まります。</li><li><b>AIに頼む：</b>下の文をそのままコピーして、使っているAIチャットに貼り付けてください。キーはAIに教えないでください。</li><li><b>ファイルを開く：</b>AIが作ったHTMLファイルをダウンロードして、ブラウザで開いてください。チャットの中のプレビューでは通信がブロックされて動かないことがあります。</li><li><b>実験する：</b>ページのいちばん上の欄にキーを入れ、二つの国を選んで比べてみましょう。エラーが出たら、画面のメッセージをそのままAIに貼り付ければ直してくれます。</li></ol>
+<h3>コピーして貼り付ける文</h3>
+<pre class="pr" dir="auto" tabindex="0">ウェブブラウザでそのまま開けるHTMLファイルを1つ作ってください。HTML・CSS・JavaScriptをすべてそのファイル1つに入れ、インストールするものはなしにしてください。
+1in8b Engine API（説明: https://1in8b.life/en/api/）を使って、二つの国でシミュレーションした人生を比べるページです。
+
+1. いちばん上にAPIキーを貼り付ける欄を置いてください。キーは k8b_ で始まります。ページを開いている間だけ使い、ファイルの中には書かないでください。
+2. 国を選ぶメニューを二つ。一覧は https://1in8b.life/api/v1/countries から取得します（キー不要）。各項目の iso3 を使い、名前は name.ja で表示してください。生まれた年の欄も一つ（1950〜2025、空欄なら今日の世界）。
+3. 「比べる」ボタンを押すと、国ごとに次のアドレスを呼び出します。
+   https://1in8b.life/api/v1/simulate?country=ISO3&amp;n=15
+   生まれた年を入れたら &amp;year=年 を付け、ヘッダーは Authorization: Bearer &lt;キー&gt;
+4. 返ってくる答えには female と male があり、それぞれに age_at_death.mean（平均寿命）、survival[&quot;65&quot;]（65歳まで生きた割合）、children_by_46（46歳までの子どもの数の平均）、at_40.working（40歳で働いている割合）、at_40.education（40歳の学歴ごとの割合）があります。割合は0から1の数字です。二つの国を並べて、わかりやすい文と簡単な棒グラフで、日本語で見せてください。
+5. 結果の下に「1in8b Engine（1in8b.life）がシミュレーションした人生で、実在の人ではありません。性別ごとに15人なので、数字はおおよそです。」と書いてください。
+6. 呼び出しに失敗したら、答えの error の文を画面に表示してください。
+無料のキーは1回に60、1か月に2000ライフユニットまでです。この比較は1か国30ユニット（生まれた年を入れると60）なので、n は15のままにしてください。</pre>
+<h2 id="more">もっと試してみる</h2>
+<ul><li>AIに「同じ国で1960年に生まれた人生と、今日生まれた人生を比べるように変えて」と頼んでみましょう。</li><li>ひとりの一生を物語のように見たいなら、<code>/api/v1/life?record=1</code> を使うように頼んでください。記録は英語で届くので、翻訳も一緒に頼みましょう。</li><li>「どう人生を終えたかも見せて（名前は /api/v1/causes から）」「グラフをもっと見やすく」のように一つずつ直してもらうと、AIと一緒に作るやり方がすぐ身につきます。</li></ul>
+<h2 id="free">無料のお試し</h2>
+<ul><li>キー1つにつき1か月2000ライフユニット。今日の世界では1つの人生が1ユニット、過去の年や未来の世界では2ユニットです。</li><li>1回の呼び出しで、一人ずつ（life）は5人まで、比較（simulate）は60ユニットまで。1分に30回まで呼び出せます。</li><li>上の比較なら、1か月に33回ほど（生まれた年を入れると16回ほど）試せます。もっと多く使う必要があれば <a href="mailto:contact@1in8b.life">contact@1in8b.life</a> へお知らせください。</li><li>研究（大学・研究所）、授業、非営利団体や公的機関、報道のように、お金を稼がない公共の目的なら、ビルダープランの大きさを1年間無料で使えます。キーを受け取る（受け取る予定の）アドレスから <a href="mailto:contact@1in8b.life">contact@1in8b.life</a> へ、どなたか、何を作るかを書いて送ってください。</li></ul>
+<h2 id="tech">開発者向けのまとめ</h2>
+<p>コードから直接呼び出すときに知っておきたいことだけをまとめました。すべてのパラメーターとフィールド、例は<a href="/en/api/#engine" hreflang="en">英語の説明書</a>にあります。</p>
+<table class="t"><tr><td><code>GET /api/v1/life</code></td><td>ひとりの人生を、生まれてから最後まで（または止めたい年齢まで）：学校、仕事、家族、引っ越し、どう終わったか、ご希望なら毎年の数字と記録まで。</td></tr><tr><td><code>GET /api/v1/simulate</code></td><td>選んだ条件で、たくさんの人生を一度に走らせた見通し：寿命、生存、死因、40歳の学歴・仕事・収入、家族、引っ越し。</td></tr><tr><td><code>GET /api/v1/person</code></td><td>いま生きている人：どの年齢でも、または探している人（韓国の看護師、ペルーのおばあさん）を。そこから先を生きていくためのトークンも受け取れます。</td></tr><tr><td><code>GET /api/v1/lineage</code></td><td>ひとつの家族の代をつなぐ人生：ひとりの人生、続いてその人生で育った一番上の子が、親がそのとき暮らしていた年と国、暮らし向きのもとに生まれ、その人生がくれた家族（名前、きょうだい、親と祖父母が亡くなった年）とともに生きる人生を、2〜5世代まで。</td></tr><tr><td><code>POST /api/v1/live</code></td><td>外から一歩ずつ生きる人生：決定は自分でして、人生の状態は封印されたトークンでやり取りします。</td></tr><tr><td><code>GET /api/v1/countries, causes, jobs, groups</code></td><td>キーなしで：答えに出てくる国、死因、仕事、グループのコードと名前。AIツール向けの仕様は <code>/api/v1/openapi.json</code> にあります。</td></tr></table>
+<pre dir="ltr">curl -H 'Authorization: Bearer k8b_…' 'https://1in8b.life/api/v1/simulate?country=KOR&amp;n=30'</pre>
+<ul><li>キーは <code>Authorization: Bearer k8b_…</code> ヘッダーで送ります。キーはサーバーに置いてください。ウェブページやダウンロードするアプリに入れると、誰でも読めてしまいます。</li><li>よく使うパラメーター：<code>country</code>（ISOの3文字コード。省略すると出生の割合に応じて選びます）、<code>sex</code>、<code>year</code>（1950–2025、過去の世界）または <code>future=1</code>（これからの世界）、<code>n</code>（人数）、<code>seed</code>（同じseedと同じエンジンのバージョンなら同じ人生）、<code>record=1</code>（毎年の記録、英語）。</li><li><code>lang=ko</code>のように入れると、記録と選択の文が20言語のうちその言語で届きます。<code>/simulate</code>は国を4つ（<code>country=KOR,NGA</code>）、生まれた年を6つ（<code>years=1960,today,future</code>）まで一度に並べて比べられます。人生ごとに経験したこと（<code>met</code>：戦争、災害、停電、家に初めて来た電気やテレビなど）が年齢と年とともに届きます。</li><li>ライフユニットで数えます。今日の世界では1つの人生が1ユニット、過去の年やこれからの世界では2ユニットです。答えの <code>usage</code> に今月の使用量が出ます。</li><li>エラーもJSONで返ります：<code>error</code>（何が起きたか）、<code>code</code>（プログラム向け）、<code>status</code>。400はエンジンが受け付けられないパラメーターや、世界にない条件、401はキーがない、または知らないキー、429は呼び出しが多すぎる（<code>rate</code>）か、今月のユニットを使い切った（<code>month</code>。<code>more</code> は追加の入手先、<code>resets</code> は月が改まる日）です。</li><li>v1のパスとフィールドは削除も名前の変更もしません。<code>meta.engine</code> が変わると、同じseedでも違う人生になることがあります。結果を再現したいときは、エンジンのバージョンと日付を残しておいてください。</li></ul>
+<h2 id="know">知っておいてほしいこと</h2>
+<ul><li>APIの人生は実際の統計に沿ってシミュレーションしたもので、現実の世界や実在の人ではありません。いちばん重い出来事（自殺などいくつか）は、求めたときだけ出てきます。</li><li>キーごとにどんな使い方をしているかを見ています。利用条件に反して使われるキーは停止することがあります。</li><li>結果を見せるときは、出典として「1in8b Engine (1in8b.life)」と書いてください。</li><li>キーは自分だけで使ってください。人に渡したり、公開の場所に載せたりしないでください。なくしたら、同じアドレスからもう一度メールを送ると新しいキーが届きます。</li><li>実在の人についての判断（健康、保険、ローン、仕事など）には使わないでください。</li><li>技術的な説明と利用条件の全文は<a href="/en/api/" hreflang="en">英語のページ</a>にあり、その条件が適用されます。</li></ul>
+<p class="methods">研究や授業に使うなら：<a href="/en/methods/" hreflang="en">方法と検証</a>（出典、データへの合わせ方、実際との差、限界、引用のしかた）と、1年間変わらない研究用の固定版（<code>engine</code>）を英語で案内しています。</p>
+<p class="methods">コードを書かずに授業で使うなら：<a href="/ja/edu/">先生のための授業用モードガイド</a>（授業用の画面、40分の授業の流れ、クラスコード）。</p>
+
+</main>
+<footer><p><a href="/ja/">80億分の1</a> · <a href="/ja/about/">このサイトについて</a> · <a href="/ja/c/">177の国と地域の統計</a> · <a href="/en/api/" hreflang="en" lang="en">English</a> · <a href="/ko/api/" hreflang="ko" lang="ko">한국어</a> · <a href="/zh/api/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="/vi/api/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/fr/api/" hreflang="fr" lang="fr">Français</a> · <a href="/th/api/" hreflang="th" lang="th">ไทย</a> · <a href="/es/api/" hreflang="es" lang="es">Español</a> · <a href="/de/api/" hreflang="de" lang="de">Deutsch</a> · <a href="/pt/api/" hreflang="pt" lang="pt">Português</a> · <a href="/ru/api/" hreflang="ru" lang="ru">Русский</a> · <a href="/tr/api/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/id/api/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/it/api/" hreflang="it" lang="it">Italiano</a> · <a href="/ar/api/" hreflang="ar" lang="ar">العربية</a> · <a href="/fa/api/" hreflang="fa" lang="fa">فارسی</a> · <a href="/uk/api/" hreflang="uk" lang="uk">Українська</a> · <a href="/pl/api/" hreflang="pl" lang="pl">Polski</a> · <a href="/hi/api/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/cs/api/" hreflang="cs" lang="cs">Čeština</a> · <a href="/ja/privacy/">プライバシーポリシー</a></p></footer>
+</body>
+</html>

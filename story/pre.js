@@ -1,0 +1,1 @@
+(function(){try{var t=JSON.parse(localStorage.getItem("one8b.reader.v1")||"{}")||{},r=document.documentElement;t.rs>=1&&t.rs<=5&&t.rs!==3&&r.setAttribute("data-rs",String(t.rs)),t.rf==="serif"&&r.setAttribute("data-rf","serif"),(t.rt==="light"||t.rt==="paper"||t.rt==="dark")&&r.setAttribute("data-rt",t.rt),t.rl==="wide"&&r.setAttribute("data-rl","wide")}catch{}})();

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>1 in 8 Billion — Expanded 210 Edition</title>
+  <meta http-equiv="refresh" content="1;url=/vi/">
+  <style>
+    body{margin:0;padding:32px 20px;font-family:system-ui,sans-serif;background:#EBF0ED;color:#13212A}
+    @media(prefers-color-scheme:dark){body{background:#0D1316;color:#E1E9E6}}
+    main{max-width:460px;margin:16vh auto;text-align:center;line-height:1.6}
+    a{display:inline-block;margin:8px 6px;padding:10px 18px;border-radius:8px;background:#8C1D3C;color:#fff;text-decoration:none;font-weight:600}
+  </style>
+  <script>
+    (function(){
+      var langs = ["ar","cs","de","en","es","fa","fr","hi","id","it","ja","ko","pl","pt","ru","th","tr","uk","vi","zh","zh-hans"];
+      var saved = "";
+      try { saved = localStorage.getItem("one8b.lang") || ""; } catch (e) {}
+      if (langs.indexOf(saved) >= 0) { location.replace("/" + saved + "/"); return; }
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.indexOf("zh-hans") === 0 || nav === "zh-cn" || nav === "zh-sg") { location.replace("/zh-hans/"); return; }
+      var base = nav.split("-")[0];
+      if (langs.indexOf(base) >= 0) { location.replace("/" + base + "/"); return; }
+      location.replace("/en/");
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <h1>1 in 8 Billion · Expanded 210</h1>
+    <p>Đang chuyển hướng đến phiên bản phù hợp...</p>
+    <a href="/vi/">Tiếng Việt</a>
+    <a href="/en/">English</a>
+  </main>
+</body>
+</html>

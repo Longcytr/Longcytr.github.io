@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>1 in 8 Billion</title>
+  <style>
+    body{margin:0;padding:32px 20px;font-family:system-ui,sans-serif;background:#EBF0ED;color:#13212A}
+    @media(prefers-color-scheme:dark){body{background:#0D1316;color:#E1E9E6}}
+    main{max-width:520px;margin:12vh auto;line-height:1.6}
+    a{display:inline-block;margin:12px 8px 0 0;padding:10px 16px;border-radius:8px;background:#8C1D3C;color:#fff;text-decoration:none;font-weight:600}
+  </style>
+  <script>
+    (function(){
+      var m = location.pathname.match(/^\/([a-z]{2}(?:-hans)?)\/(m|s|h|v)(?:\/.*)?$/);
+      if (m) { location.replace("/" + m[1] + "/?route=" + encodeURIComponent(location.pathname)); }
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>Select a language to continue:</p>
+    <a href="/vi/">Tiếng Việt</a>
+    <a href="/en/">English</a>
+  </main>
+</body>
+</html>
